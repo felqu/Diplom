@@ -1,1 +1,0 @@
-"""proctoring-service package."""

@@ -1,10 +1,13 @@
 # Границы сервисов
 
-| Контекст | Владелец данных | Основные события |
-| --- | --- | --- |
-| Идентификация и оргструктура | identity-organization-service | `UserBlocked`, `RoleChanged` |
-| Знания и AI-генерация | knowledge-ai-service | `DocumentIndexed`, `TestGenerated` |
-| Оценивание и прохождение | assessment-testing-service | `TestPublished`, `TestAssigned`, `TestCompleted` |
-| Адаптация | adaptive-learning-service | `RecommendationCreated` |
-| Аналитика | analytics-service | Потребляет события, не владеет транзакционными данными |
-| Отчётность и уведомления | reporting-notification-service | `ReportGenerated`, `NotificationSent` |
+API Gateway передаёт запрос сотрудника сервису тестирования. Сервис проверяет учётную запись через внутренний запрос GET /me и сопоставляет её UUID с получателем назначения. Сбой проверки блокирует доступ.
+
+| Сервис | Ответственность |
+|---|---|
+| identity-organization-service | Пользователи, одна роль на пользователя, разрешения и группы |
+| knowledge-ai-service | Документы, редакции, текстовые фрагменты и векторы, запросы генерации и согласование черновиков |
+| assessment-testing-service | Вопросы и калибровки, версии теста, назначения, попытки, адаптивный выбор и оценивание |
+
+Результат прокторинга можно сохранить в `attempts.proctoring_result`. Данные для отчётов доступны в попытках и ответах. Выбор следующего вопроса выполняется внутри сервиса тестирования. Эти функции не требуют отдельных баз.
+
+[Таблицы, связи и диаграммы](databases/README.md)

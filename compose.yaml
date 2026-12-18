@@ -1,69 +1,102 @@
 name: learning-platform
 
+x-postgres: &postgres
+  image: postgres:18
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+    interval: 3s
+    timeout: 3s
+    retries: 20
+
 services:
   api-gateway:
     build: ./apps/api-gateway
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     environment:
-      IDENTITY_ORGANIZATION_SERVICE_URL: http://identity-organization-service:8000
       ASSESSMENT_TESTING_SERVICE_URL: http://assessment-testing-service:8000
     depends_on:
-      - identity-organization-service
       - assessment-testing-service
+
+  identity-db:
+    <<: *postgres
+    environment:
+      POSTGRES_DB: identity_organization
+      POSTGRES_USER: identity
+      POSTGRES_PASSWORD: ${IDENTITY_PASSWORD:-identity_dev}
+    volumes:
+      - identity-data:/var/lib/postgresql
+      - ./services/identity-organization-service/migrations:/docker-entrypoint-initdb.d:ro
+
+  knowledge-db:
+    <<: *postgres
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_DB: knowledge_ai
+      POSTGRES_USER: knowledge
+      POSTGRES_PASSWORD: ${KNOWLEDGE_PASSWORD:-knowledge_dev}
+    volumes:
+      - knowledge-data:/var/lib/postgresql
+      - ./services/knowledge-ai-service/migrations:/docker-entrypoint-initdb.d:ro
+
+  assessment-db:
+    <<: *postgres
+    environment:
+      POSTGRES_DB: assessment_testing
+      POSTGRES_USER: assessment
+      POSTGRES_PASSWORD: ${ASSESSMENT_PASSWORD:-assessment_dev}
+    volumes:
+      - assessment-data:/var/lib/postgresql
+      - ./services/assessment-testing-service/migrations:/docker-entrypoint-initdb.d:ro
 
   identity-organization-service:
     build: ./services/identity-organization-service
     environment:
-      SERVICE_NAME: identity-organization-service
+      DATABASE_URL: postgresql://identity:${IDENTITY_PASSWORD:-identity_dev}@identity-db/identity_organization
+    depends_on:
+      identity-db:
+        condition: service_healthy
 
   assessment-testing-service:
     build: ./services/assessment-testing-service
     environment:
-      SERVICE_NAME: assessment-testing-service
-
-  learning-service:
-    build: ./services/learning-service
-    environment:
-      SERVICE_NAME: learning-service
+      DATABASE_URL: postgresql://assessment:${ASSESSMENT_PASSWORD:-assessment_dev}@assessment-db/assessment_testing
+      IDENTITY_ORGANIZATION_SERVICE_URL: http://identity-organization-service:8000
+      CAT_MIN_ANSWERS: ${CAT_MIN_ANSWERS:-5}
+      CAT_MAX_ITEMS: ${CAT_MAX_ITEMS:-30}
+      CAT_TARGET_SE: ${CAT_TARGET_SE:-0.35}
+      CAT_PASS_THETA: ${CAT_PASS_THETA:-}
+    depends_on:
+      assessment-db:
+        condition: service_healthy
+      identity-organization-service:
+        condition: service_started
 
   knowledge-ai-service:
     build: ./services/knowledge-ai-service
     environment:
-      SERVICE_NAME: knowledge-ai-service
-
-  proctoring-service:
-    build: ./services/proctoring-service
-    environment:
-      SERVICE_NAME: proctoring-service
-
-  adaptive-learning-service:
-    build: ./services/adaptive-learning-service
-    environment:
-      SERVICE_NAME: adaptive-learning-service
-
-  analytics-service:
-    build: ./services/analytics-service
-    environment:
-      SERVICE_NAME: analytics-service
-
-  reporting-notification-service:
-    build: ./services/reporting-notification-service
-    environment:
-      SERVICE_NAME: reporting-notification-service
+      DATABASE_URL: postgresql://knowledge:${KNOWLEDGE_PASSWORD:-knowledge_dev}@knowledge-db/knowledge_ai
+    depends_on:
+      knowledge-db:
+        condition: service_healthy
 
   message-broker:
     image: rabbitmq:3-management-alpine
     ports:
-      - "5672:5672"
-      - "15672:15672"
+      - "127.0.0.1:5672:5672"
+      - "127.0.0.1:15672:15672"
 
   object-storage:
     image: minio/minio:latest
     command: server /data --console-address ":9001"
     environment:
       MINIO_ROOT_USER: minio
-      MINIO_ROOT_PASSWORD: miniosecret
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-miniosecret}
     ports:
-      - "9000:9000"
-      - "9001:9001"
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+
+volumes:
+  identity-data:
+  assessment-data:
+  knowledge-data:

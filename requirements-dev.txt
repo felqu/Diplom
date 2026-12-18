@@ -1,0 +1,6 @@
+-e ./apps/api-gateway
+-e ./services/assessment-testing-service
+-e ./services/identity-organization-service
+-e ./services/knowledge-ai-service
+pytest>=8
+ruff>=0.9
