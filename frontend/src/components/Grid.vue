@@ -2,6 +2,9 @@
 import { computed, type CSSProperties } from 'vue'
 import type { Block } from '../model'
 import Icon from './Icon.vue'
+import Participants from './Participants.vue'
+import QuestionSummary from './QuestionSummary.vue'
+import TestQuestions from './TestQuestions.vue'
 import Editor from './Editor.vue'
 const props = defineProps<{ items: Block[]; width: number }>()
 const emit = defineEmits<{ activate: [block: Block] }>()
@@ -77,8 +80,18 @@ const labels: Record<string, string> = {
 <template>
   <div class="grid" :style="grid.style">
     <template v-for="(o, i) in items" :key="o.field?.key || i">
+      <Participants v-if="o.component === 'participants'" :style="style(o)" />
+      <TestQuestions
+        v-else-if="o.component === 'testQuestions'"
+        :style="style(o)"
+      />
+      <QuestionSummary
+        v-else-if="o.component === 'question'"
+        :compact="o.width === 470"
+        :style="style(o)"
+      />
       <Editor
-        v-if="o.field"
+        v-else-if="o.field"
         :field="o.field"
         :label="o.label"
         :style="style(o)"

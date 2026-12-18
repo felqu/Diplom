@@ -12,11 +12,11 @@ import {
 export const values = reactive<Record<string, string>>({})
 export const chosen = ref([0, 1, 2, 3, 4, 5])
 export const previewFrom = ref('36')
-const participants = ref([1, 6])
+export const participants = ref([1, 6])
 const pending = ref<number[]>([])
-const mandatory = ref([0, 2])
+export const mandatory = ref([0, 2])
 const index = reactive<Record<string, number>>({})
-const selected = reactive({
+export const selected = reactive({
   account: 0,
   question: 0,
   attempt: 0,
@@ -31,7 +31,9 @@ watch(
   overlay,
   (id) => {
     if (id === 'participants') pending.value = [...participants.value]
-    if (id === 'pickQuestions') pending.value = [...chosen.value]
+    if (id === 'pickQuestions')
+      pending.value = page.value === '33' ? [] : [...chosen.value]
+    if (!id) picking = ''
   },
   { immediate: true },
 )
@@ -209,8 +211,6 @@ function updateSelection(o: Block) {
   if (op === 'person' && o.items?.[0])
     check(o.items[0], pending.value.includes(+arg))
   if (op === 'pickQ') check(o, pending.value.includes(+arg))
-  if (op === 'mandatory' && o.width === 20)
-    check(o, mandatory.value.includes(+arg))
   if (op === 'key' && keys[arg]) check(o, keys[arg].includes(+pos))
   if (op === 'filterSel' && o.width === 20)
     check(o, !!values[arg + '.selected'])
@@ -222,11 +222,6 @@ function updateSelection(o: Block) {
     )
   if (o.text?.startsWith('Выбрано '))
     o.text = o.text.replace(/\d+$/, String(pending.value.length))
-  if (
-    op === 'qopen' &&
-    ['25', 'pickQuestions'].includes(overlay.value || page.value)
-  )
-    o.action = 'qopen:' + selected.question
 }
 function substitutions(id: string): Record<string, string> {
   const u = directory[selected.account]
@@ -278,10 +273,103 @@ function substitutions(id: string): Record<string, string> {
   }
   return {}
 }
+function bindQuestion(items: Block[]) {
+  const q = questions[selected.question]
+  const first = questions[0]
+  const labels: Record<string, string> = {
+    [first.text]: q.text,
+    [first.topic]: q.topic,
+    [first.kind]: q.kind,
+    [first.criteria]: q.criteria,
+    'Генерация ИИ': q.src,
+    '1.24': String(q.a ?? '—'),
+    '-0.42': String(q.b ?? '—'),
+    '2026.12': q.scale || '—',
+    'Редакция 3': 'Редакция ' + q.ver,
+    'ID вопроса   Q-1248': 'ID вопроса   ' + q.id,
+    'ID редакции   V-3642': 'ID редакции   ' + q.vid,
+    'Номер версии   3': 'Номер версии   ' + q.ver,
+  }
+  let choice = 0
+  for (const o of all(items)) {
+    if (o.text && Object.hasOwn(labels, o.text)) o.text = labels[o.text]
+    if (o.label === 'Выбрать') {
+      o.radius = q.kind === 'Один вариант' ? 10 : 5
+      check(o, Array.isArray(q.key) && q.key.includes(choice++))
+    }
+    if (o.label?.startsWith('Поле · Вариант') && o.items) {
+      const n = Number(o.label.slice(-1)) - 1
+      o.items[0].text = q.opts[n] ?? ''
+    }
+  }
+  if (typeof q.key === 'string') {
+    const editor = all(items).find((o) => o.label === 'Редакция вопроса')
+    if (editor?.items) {
+      editor.items = editor.items.filter((o) => o.y < 216 || o.y >= 430)
+      editor.items.push(
+        { x: 0, y: 216, text: 'Эталонный ответ', size: 14, weight: 500 },
+        { x: 0, y: 256, width: 650, text: q.key },
+      )
+    }
+  }
+}
+function bindDraft(o: Block) {
+  const n = selected.draft
+  const q = questions[[0, 1, 3, 4][n]]
+  if (o.text === 'Вопрос 1 из 4') o.text = 'Вопрос ' + (n + 1) + ' из 4'
+  if (o.field?.key.startsWith('generated.0.')) {
+    const [, , key, pos] = o.field.key.split('.')
+    o.field.key = o.field.key.replace('generated.0', 'generated.' + n)
+    if (key === 'opts') o.field.value = q.opts[+pos]
+    if (
+      key === 'kind' ||
+      key === 'text' ||
+      key === 'topic' ||
+      key === 'criteria'
+    )
+      o.field.value = q[key]
+  }
+  if (o.action?.startsWith('key:generated.0:')) {
+    o.action = o.action.replace('generated.0', 'generated.' + n)
+    o.radius = q.kind === 'Один вариант' ? 10 : 5
+    check(
+      o,
+      Array.isArray(q.key) && q.key.includes(Number(o.action.split(':')[2])),
+    )
+  }
+}
+function bindBuilder(items: Block[]) {
+  const summary = items.find((o) =>
+    o.items?.some((t) => t.text === 'Калибровано'),
+  )
+  if (!summary?.items) return
+  const list = chosen.value.map((i) => questions[i])
+  const counts: Record<string, string> = {
+    Вопросов: String(list.length),
+    Тем: String(new Set(list.map((q) => q.topic)).size),
+    Калибровано: list.filter((q) => q.scale).length + ' из ' + list.length,
+  }
+  for (const o of summary.items) {
+    const label = summary.items.find((t) => t.x === o.x && t.y === 24)?.text
+    if (label && counts[label] && o.y === 60) o.text = counts[label]
+    if (o.x === 22 && o.y === 23 && values.testName)
+      o.text = values.testName.slice(0, 25)
+  }
+}
+
 export function prepare(id: string, layout: Layout) {
   const items = structuredClone(layout.items)
   paginate(id, items)
+  if (id === '27') bindQuestion(items)
+  if (['32', '34', '36'].includes(id)) bindBuilder(items)
   const replace = substitutions(id)
+  if (id === 'assign') {
+    replace['2'] = String(participants.value.length)
+    if (values.until)
+      replace['Сдать до   22.12.2026 18:00'] = 'Сдать до   ' + values.until
+  }
+  if (['participants', 'assign'].includes(id) && values.publishedTest)
+    replace['Стандарты сервиса · v3'] = values.publishedTest
   for (const o of all(items)) {
     if (o.text && Object.hasOwn(replace, o.text)) o.text = replace[o.text]
     if (
@@ -291,6 +379,20 @@ export function prepare(id: string, layout: Layout) {
     ) {
       const label = o.items?.find((x) => x.text)
       if (label) label.text = selections[id + o.label]
+    }
+    if (id === '23' || id === '24') bindDraft(o)
+    if ((id === '25' || id === 'pickQuestions') && o.row && o.items) {
+      o.items = o.items.filter((b) => b.action)
+      if (rowIndex(o) === selected.question) {
+        o.color = '#f1f2f3'
+        o.items.unshift({
+          x: 0,
+          y: 0,
+          width: 3,
+          height: o.height,
+          color: '#202123',
+        })
+      }
     }
     updateSelection(o)
   }
@@ -330,7 +432,6 @@ const shortcuts: Record<string, string> = {
   service: '15',
   refreshAudit: 'online',
   pdf: 'download',
-  nextQ: '50',
 }
 export function activate(o: Block, layout: Layout) {
   const action = o.action
@@ -339,12 +440,18 @@ export function activate(o: Block, layout: Layout) {
   const id = overlay.value || page.value
   const i = Number(arg)
   if (o.label?.startsWith('Поле · ')) picking = id + o.label
-  if (op === 'close' && picking && (o.label || o.text)) {
+  if (op === 'close' && picking && !o.button && (o.label || o.text)) {
     selections[picking] =
       id === 'calendar' ? o.text + '.12.2026' : o.label || o.text || ''
     picking = ''
   }
   switch (op) {
+    case 'assign':
+      if (!participants.value.length) return go('required')
+      break
+    case 'generate':
+      selected.draft = 0
+      break
     case 'prevPage':
     case 'nextPage':
       index[id] = (index[id] || 0) + (op === 'prevPage' ? -1 : 1)
@@ -411,8 +518,6 @@ export function activate(o: Block, layout: Layout) {
       return
     case 'toggleCat':
       return go(page.value === '34' ? '32' : '34')
-    case 'mandatory':
-      return toggle(mandatory.value, i)
     case 'pickQ':
     case 'person':
       return toggle(pending.value, i)
@@ -440,20 +545,12 @@ export function activate(o: Block, layout: Layout) {
     case 'usePeople':
       participants.value = [...pending.value]
       return go('close')
-    case 'exclude':
-      participants.value = participants.value.filter((n) => n !== i)
-      return
-    case 'remove':
-      if (arg) {
-        selected.remove = i
-        return go('removeItem')
-      }
-      break
     case 'removed':
       if (id === 'removeItem')
         chosen.value = chosen.value.filter((n) => n !== selected.remove)
       break
     case '35':
+      if (!chosen.value.length) return go('few')
       previewFrom.value = page.value
       break
     case 'nextQ':

@@ -37,8 +37,9 @@ const nav = computed(() => navigation[current.value.role ?? '2'])
     </aside>
     <main>
       <header>
-        <span>{{ nav.title }}</span
-        ><Icon name="ChevronRight" /><b>{{ current.section }}</b>
+        <span>{{ nav.title }}</span><Icon name="ChevronRight" /><b>{{
+          current.section
+        }}</b>
         <button class="search" @click="go('search')">
           <Icon name="Search" />Поиск<small>⌘ K</small>
         </button>

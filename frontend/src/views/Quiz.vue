@@ -31,7 +31,12 @@ const quiz = [
 const preview = page.value === '35'
 const series =
   preview && chosen.value.length ? chosen.value.map((i) => questions[i]) : quiz
-const index = ref(preview ? 0 : ['49', 'multi', 'free'].indexOf(page.value))
+const previewIndex = ref(0)
+const index = computed(() =>
+  preview
+    ? previewIndex.value
+    : Math.max(0, ['49', 'multi', 'free'].indexOf(page.value)),
+)
 const number = computed(() => index.value + (preview ? 1 : 7))
 const item = computed(() => series[index.value])
 const multiple = computed(() => item.value.kind === 'Несколько вариантов')
@@ -66,7 +71,7 @@ const time = computed(() =>
 function next() {
   if (!preview) go(['multi', 'free', '50'][index.value])
   else if (index.value === series.length - 1) go(previewFrom.value)
-  else index.value++
+  else previewIndex.value++
 }
 </script>
 <template>
@@ -139,7 +144,12 @@ function next() {
         </template>
       </section>
       <footer>
-        <button v-if="preview" class="btn" :disabled="!index" @click="index--">
+        <button
+          v-if="preview"
+          class="btn"
+          :disabled="!index"
+          @click="previewIndex--"
+        >
           <Icon name="ChevronLeft" />Назад
         </button>
         <button v-else class="btn" @click="go('skip')">Пропустить</button>

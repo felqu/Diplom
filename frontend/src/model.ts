@@ -8,6 +8,7 @@ export interface Field {
   area?: boolean
 }
 export interface Block {
+  component?: 'question' | 'participants' | 'testQuestions'
   x: number
   y: number
   width?: number

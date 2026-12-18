@@ -56,7 +56,10 @@ onUnmounted(() => {
   <Portal v-else-if="current.role" :style="{ zoom: scale }"
     ><Screen :id="page" :key="page"
   /></Portal>
-  <Quiz v-else-if="['35', '49', 'multi', 'free'].includes(page)" :key="page" />
+  <Quiz
+    v-else-if="['35', '49', 'multi', 'free'].includes(page)"
+    :key="page === '35' ? 'preview' : 'attempt'"
+  />
   <Access v-else :key="page" />
   <dialog
     ref="popup"
