@@ -1,0 +1,175 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Роли и права", "size": 32, "weight": 500 },
+    { "x": 868, "y": 4, "width": 244, "height": 44, "radius": 8, "color": "#202123", "action": "rights", "button": true, "text": "Сохранить изменения", "ink": "#FFFFFF" },
+    {
+      "x": 4,
+      "y": 100,
+      "width": 1112,
+      "height": 56,
+      "radius": 8,
+      "color": "#F4F4F5",
+      "label": "У каждого сотрудника одна роль. Изменения применятся ко всем пользователям выбранной роли.",
+      "items": [
+        { "x": 16, "y": 18, "width": 18, "height": 18, "color": "#191A1B", "icon": "Info" },
+        { "x": 48, "y": 16, "width": 1052, "color": "#191A1B", "text": "У каждого сотрудника одна роль. Изменения применятся ко всем пользователям выбранной роли", "size": 15, "weight": 500 }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 180,
+      "width": 1112,
+      "height": 632,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Матрица разрешений",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Матрица разрешений", "size": 18, "weight": 600 },
+        { "x": 28, "y": 82, "color": "#616368", "text": "Действие", "size": 14, "weight": 500 },
+        { "x": 446, "y": 82, "color": "#616368", "text": "Администратор", "size": 14, "weight": 500 },
+        { "x": 668, "y": 82, "color": "#616368", "text": "Специалист", "size": 14, "weight": 500 },
+        { "x": 884, "y": 82, "color": "#616368", "text": "Сотрудник", "size": 14, "weight": 500 },
+        { "x": 26, "y": 122, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 138, "color": "#191A1B", "text": "Управление пользователями", "size": 15, "weight": 500 },
+        {
+          "x": 494,
+          "y": 138,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 708, "y": 138, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 924, "y": 138, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 176, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 192, "color": "#191A1B", "text": "Управление правами", "size": 15, "weight": 500 },
+        {
+          "x": 494,
+          "y": 192,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 708, "y": 192, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 924, "y": 192, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 230, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 246, "color": "#191A1B", "text": "Просмотр аудита", "size": 15, "weight": 500 },
+        {
+          "x": 494,
+          "y": 246,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 708, "y": 246, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 924, "y": 246, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 284, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 300, "color": "#191A1B", "text": "Подготовка вопросов", "size": 15, "weight": 500 },
+        { "x": 494, "y": 300, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 708,
+          "y": 300,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 924, "y": 300, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 338, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 354, "color": "#191A1B", "text": "Согласование черновиков ИИ", "size": 15, "weight": 500 },
+        { "x": 494, "y": 354, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 708,
+          "y": 354,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 924, "y": 354, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 392, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 408, "color": "#191A1B", "text": "Назначение тестов", "size": 15, "weight": 500 },
+        { "x": 494, "y": 408, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 708,
+          "y": 408,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 924, "y": 408, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 446, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 462, "color": "#191A1B", "text": "Просмотр групповых отчётов", "size": 15, "weight": 500 },
+        { "x": 494, "y": 462, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 708,
+          "y": 462,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 924, "y": 462, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 26, "y": 500, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 516, "color": "#191A1B", "text": "Прохождение тестирования", "size": 15, "weight": 500 },
+        { "x": 494, "y": 516, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 708, "y": 516, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 924,
+          "y": 516,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 26, "y": 554, "width": 1058, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 570, "color": "#191A1B", "text": "Просмотр своего результата", "size": 15, "weight": 500 },
+        { "x": 494, "y": 570, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        { "x": 708, "y": 570, "width": 20, "height": 20, "radius": 4, "color": "#FFFFFF", "border": "#B5B6BA" },
+        {
+          "x": 924,
+          "y": 570,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "width": 336,
+  "height": 268,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 20, "y": 16, "color": "#616368", "text": "Документ", "size": 14, "weight": 500 },
+    { "x": 16, "y": 48, "width": 304, "height": 1, "color": "#E1E2E4" },
+    {
+      "x": 8,
+      "y": 56,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "19",
+      "label": "Открыть",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FileText" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Открыть", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 96,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "revision",
+      "label": "Новая редакция",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Upload" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Новая редакция", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 136,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "reindex",
+      "label": "Индексировать",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "RefreshCw" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Индексировать", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 176,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "download",
+      "label": "Скачать",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Download" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Скачать", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 216,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "deleteDoc",
+      "label": "Удалить",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#A92F35", "icon": "Trash2" },
+        { "x": 44, "y": 10, "color": "#A92F35", "text": "Удалить", "size": 15 }
+      ]
+    }
+  ]
+}

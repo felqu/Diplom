@@ -1,0 +1,70 @@
+{
+  "width": 552,
+  "height": 539,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 26, "y": 26, "color": "#191A1B", "text": "Быстрый поиск", "size": 21, "weight": 600 },
+    { "x": 506, "y": 28, "width": 18, "height": 18, "color": "#616368", "icon": "X", "action": "close" },
+    { "x": 24, "y": 78, "width": 504, "height": 1, "color": "#E1E2E4" },
+    { "x": 26, "y": 106, "color": "#191A1B", "text": "Запрос", "size": 14, "weight": 500 },
+    {
+      "x": 24,
+      "y": 132,
+      "width": 504,
+      "height": 48,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Запрос",
+      "field": { "key": "search.Запрос", "placeholder": "Запрос", "value": "Возврат", "search": true }
+    },
+    {
+      "x": 28,
+      "y": 212,
+      "width": 492,
+      "height": 64,
+      "radius": 8,
+      "action": "19",
+      "label": "Регламент возвратов",
+      "items": [
+        { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FileText" },
+        { "x": 32, "y": 8, "color": "#191A1B", "text": "Регламент возвратов", "size": 15, "weight": 500 },
+        { "x": 32, "y": 34, "color": "#616368", "text": "Документ", "size": 14 },
+        { "x": 472, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+      ]
+    },
+    {
+      "x": 28,
+      "y": 296,
+      "width": 492,
+      "height": 64,
+      "radius": 8,
+      "action": "27",
+      "label": "Срок возврата товара",
+      "items": [
+        { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Layers" },
+        { "x": 32, "y": 8, "color": "#191A1B", "text": "Срок возврата товара", "size": 15, "weight": 500 },
+        { "x": 32, "y": 34, "color": "#616368", "text": "Вопрос", "size": 14 },
+        { "x": 472, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+      ]
+    },
+    {
+      "x": 28,
+      "y": 380,
+      "width": 492,
+      "height": 64,
+      "radius": 8,
+      "action": "29",
+      "label": "Возврат товаров",
+      "items": [
+        { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FolderOpen" },
+        { "x": 32, "y": 8, "color": "#191A1B", "text": "Возврат товаров", "size": 15, "weight": 500 },
+        { "x": 32, "y": 34, "color": "#616368", "text": "Тема", "size": 14 },
+        { "x": 472, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+      ]
+    },
+    { "x": 24, "y": 468, "width": 144, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "close", "button": true, "text": "Закрыть", "ink": "#191A1B" },
+    { "x": 224, "y": 468, "width": 304, "height": 44, "radius": 8, "color": "#202123", "action": "25", "button": true, "text": "Все результаты", "ink": "#FFFFFF" }
+  ]
+}

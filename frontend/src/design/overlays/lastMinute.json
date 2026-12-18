@@ -1,0 +1,13 @@
+{
+  "width": 528,
+  "height": 236,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 480, "y": 32, "width": 18, "height": 18, "color": "#616368", "icon": "X", "action": "close" },
+    { "x": 28, "y": 26, "width": 436, "color": "#191A1B", "text": "Осталась одна минута", "size": 21, "weight": 600 },
+    { "x": 28, "y": 76, "width": 468, "color": "#616368", "text": "Отправьте ответ до окончания времени", "size": 16 },
+    { "x": 256, "y": 168, "width": 108, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "close", "button": true, "text": "Отмена", "ink": "#191A1B" },
+    { "x": 376, "y": 168, "width": 124, "height": 44, "radius": 8, "color": "#202123", "action": "49", "button": true, "text": "Продолжить", "ink": "#FFFFFF" }
+  ]
+}

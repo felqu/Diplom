@@ -1,0 +1,76 @@
+{
+  "width": 336,
+  "height": 268,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 20, "y": 16, "color": "#616368", "text": "Выбрать группу", "size": 14, "weight": 500 },
+    { "x": 16, "y": 48, "width": 304, "height": 1, "color": "#E1E2E4" },
+    {
+      "x": 8,
+      "y": 56,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "color": "#F0F0F1",
+      "action": "close",
+      "label": "Поддержка · линия 1",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "CircleCheck" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Поддержка · линия 1", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 96,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Продажи",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Продажи", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 136,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Логистика",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Логистика", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 176,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Контроль качества",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Контроль качества", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 216,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Поддержка · линия 2",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Поддержка · линия 2", "size": 15 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Назначение теста", "size": 32, "weight": 500 },
+    { "x": 686, "y": 4, "width": 156, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "38", "button": true, "text": "Отмена", "ink": "#191A1B" },
+    { "x": 858, "y": 4, "width": 254, "height": 44, "radius": 8, "color": "#202123", "action": "assign", "button": true, "text": "Назначить тест", "ink": "#FFFFFF" },
+    {
+      "x": 0,
+      "y": 80,
+      "width": 660,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры назначения",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры назначения", "size": 18, "weight": 600 },
+        { "x": 24, "y": 78, "color": "#191A1B", "text": "Тест и опубликованная версия", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 104,
+          "width": 612,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Тест и опубликованная версия",
+          "field": {
+            "key": "publishedTest",
+            "placeholder": "Выберите тест",
+            "choices": [
+              "Стандарты сервиса · v3",
+              "Адаптация новичков · v4",
+              "Правила доставки · v3",
+              "Программа лояльности · v2",
+              "Работа с обращениями · v3"
+            ],
+            "caption": "Тест и опубликованная версия",
+            "value": "Стандарты сервиса · v3"
+          }
+        },
+        { "x": 24, "y": 176, "color": "#191A1B", "text": "Кто назначает", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 202,
+          "width": 296,
+          "height": 42,
+          "radius": 8,
+          "color": "#F4F4F5",
+          "border": "#E1E2E4",
+          "label": "Кто назначает",
+          "field": { "key": "39.Кто назначает", "placeholder": "Анна Корнеева" }
+        },
+        { "x": 336, "y": 176, "color": "#191A1B", "text": "Исходная группа", "size": 14, "weight": 500 },
+        {
+          "x": 336,
+          "y": 202,
+          "width": 300,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Исходная группа",
+          "field": {
+            "key": "origin",
+            "placeholder": "Без группы",
+            "choices": [
+              "",
+              "Поддержка · линия 1",
+              "Поддержка · линия 2",
+              "Продажи",
+              "Логистика",
+              "Контроль качества",
+              "Стажёры"
+            ],
+            "caption": "Исходная группа",
+            "value": "Поддержка · линия 1"
+          }
+        },
+        { "x": 24, "y": 284, "width": 612, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 312, "width": 500, "color": "#191A1B", "text": "Сроки и ограничения", "size": 18, "weight": 600 },
+        { "x": 24, "y": 378, "color": "#191A1B", "text": "Доступ с", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 404,
+          "width": 296,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Доступ с",
+          "field": { "key": "from", "placeholder": "ДД.ММ.ГГГГ ЧЧ:ММ", "caption": "Доступ с", "value": "16.12.2026 10:00" }
+        },
+        { "x": 336, "y": 378, "color": "#191A1B", "text": "Сдать до", "size": 14, "weight": 500 },
+        {
+          "x": 336,
+          "y": 404,
+          "width": 300,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Сдать до",
+          "field": { "key": "until", "placeholder": "ДД.ММ.ГГГГ ЧЧ:ММ", "caption": "Сдать до", "value": "22.12.2026 18:00" }
+        },
+        { "x": 24, "y": 480, "color": "#191A1B", "text": "Максимум попыток", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 506,
+          "width": 296,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Максимум попыток",
+          "field": { "key": "tries", "placeholder": "Число попыток", "caption": "Максимум попыток", "value": "2" }
+        },
+        { "x": 336, "y": 480, "color": "#191A1B", "text": "Минут на попытку", "size": 14, "weight": 500 },
+        {
+          "x": 336,
+          "y": 506,
+          "width": 300,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Минут на попытку",
+          "field": { "key": "limit", "placeholder": "Без ограничения", "caption": "Минут на попытку", "value": "30" }
+        },
+        { "x": 24, "y": 574, "width": 608, "color": "#616368", "text": "Время указано по Москве. Чтобы не ограничивать длительность попытки, оставьте поле минут пустым.", "size": 14 },
+        { "x": 24, "y": 658, "width": 612, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 690, "width": 200, "color": "#616368", "text": "ID назначения", "size": 14 },
+        { "x": 262, "y": 690, "width": 374, "color": "#191A1B", "text": "Автоматически для каждого участника", "size": 14, "weight": 500, "align": "right" }
+      ]
+    },
+    {
+      "x": 680,
+      "y": 80,
+      "width": 432,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Участники",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Участники", "size": 18, "weight": 600 },
+        { "x": 350, "y": 22, "width": 58, "color": "#616368", "text": "2", "size": 18, "weight": 500, "align": "right" },
+        { "x": 24, "y": 80, "width": 384, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "participants", "button": true, "text": "Выбрать участников", "ink": "#191A1B", "icon": "Plus" },
+        { "x": 24, "y": 161, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 170, "width": 36, "color": "#323336", "text": "АВ", "size": 13, "weight": 500, "align": "center" },
+        { "x": 76, "y": 158, "color": "#191A1B", "text": "Алина Власова", "size": 15, "weight": 500 },
+        { "x": 76, "y": 183, "width": 286, "color": "#616368", "text": "a.vlasova@mera.ru", "size": 13 },
+        { "x": 384, "y": 172, "width": 18, "height": 18, "color": "#616368", "icon": "X", "action": "exclude:1" },
+        { "x": 24, "y": 215, "width": 384, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 235, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 244, "width": 36, "color": "#323336", "text": "МК", "size": 13, "weight": 500, "align": "center" },
+        { "x": 76, "y": 232, "color": "#191A1B", "text": "Марк Котов", "size": 15, "weight": 500 },
+        { "x": 76, "y": 257, "width": 286, "color": "#616368", "text": "m.kotov@mera.ru", "size": 13 },
+        { "x": 384, "y": 246, "width": 18, "height": 18, "color": "#616368", "icon": "X", "action": "exclude:6" },
+        { "x": 24, "y": 289, "width": 384, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 658, "width": 384, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 690, "width": 280, "color": "#616368", "text": "Персональных назначений", "size": 14 },
+        { "x": 328, "y": 688, "width": 80, "color": "#191A1B", "text": "2", "size": 17, "weight": 600, "align": "right" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Мои тесты", "size": 32, "weight": 500 },
+    { "x": 2, "y": 138, "width": 1110, "height": 1, "color": "#E1E2E4" },
+    { "x": 2, "y": 98, "color": "#191A1B", "text": "Доступны  5", "size": 15, "weight": 500, "action": "47" },
+    { "x": 2, "y": 136, "width": 104, "height": 2, "radius": 1, "color": "#191A1B" },
+    { "x": 134, "y": 98, "color": "#616368", "text": "Завершены  12", "size": 15, "weight": 500, "action": "51" },
+    { "x": 282, "y": 98, "color": "#616368", "text": "Просрочены  2", "size": 15, "weight": 500, "action": "overdue" },
+    {
+      "x": 4,
+      "y": 160,
+      "width": 1112,
+      "height": 116,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 28, "y": 28, "color": "#191A1B", "text": "Стандарты сервиса", "size": 18, "weight": 600 },
+        { "x": 28, "y": 64, "color": "#616368", "text": "Диагностика    ·    30 минут    ·    2 попытки", "size": 14 },
+        { "x": 526, "y": 48, "color": "#191A1B", "text": "До 22 декабря", "size": 15, "weight": 500 },
+        {
+          "x": 716,
+          "y": 44,
+          "width": 140,
+          "height": 28,
+          "label": "Статус · В процессе",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#89521E" },
+            { "x": 16, "y": 6, "width": 124, "color": "#89521E", "text": "В процессе", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 900, "y": 36, "width": 184, "height": 44, "radius": 8, "color": "#202123", "action": "49", "button": true, "text": "Продолжить", "ink": "#FFFFFF" }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 292,
+      "width": 1112,
+      "height": 116,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 28, "y": 28, "color": "#191A1B", "text": "Адаптация новичков", "size": 18, "weight": 600 },
+        { "x": 28, "y": 64, "color": "#616368", "text": "Аттестация    ·    30 минут    ·    2 попытки", "size": 14 },
+        { "x": 526, "y": 48, "color": "#191A1B", "text": "До 23 декабря", "size": 15, "weight": 500 },
+        {
+          "x": 716,
+          "y": 44,
+          "width": 140,
+          "height": 28,
+          "label": "Статус · Назначен",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 124, "color": "#191A1B", "text": "Назначен", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 900, "y": 36, "width": 184, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "48", "button": true, "text": "Открыть", "ink": "#191A1B" }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 424,
+      "width": 1112,
+      "height": 116,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 28, "y": 28, "color": "#191A1B", "text": "Работа с возражениями", "size": 18, "weight": 600 },
+        { "x": 28, "y": 64, "color": "#616368", "text": "Диагностика    ·    30 минут    ·    2 попытки", "size": 14 },
+        { "x": 526, "y": 48, "color": "#191A1B", "text": "До 24 декабря", "size": 15, "weight": 500 },
+        {
+          "x": 716,
+          "y": 44,
+          "width": 140,
+          "height": 28,
+          "label": "Статус · Назначен",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 124, "color": "#191A1B", "text": "Назначен", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 900, "y": 36, "width": 184, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "48", "button": true, "text": "Открыть", "ink": "#191A1B" }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 556,
+      "width": 1112,
+      "height": 116,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 28, "y": 28, "color": "#191A1B", "text": "Правила доставки", "size": 18, "weight": 600 },
+        { "x": 28, "y": 64, "color": "#616368", "text": "Аттестация    ·    30 минут    ·    2 попытки", "size": 14 },
+        { "x": 526, "y": 48, "color": "#191A1B", "text": "До 25 декабря", "size": 15, "weight": 500 },
+        {
+          "x": 716,
+          "y": 44,
+          "width": 140,
+          "height": 28,
+          "label": "Статус · Назначен",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 124, "color": "#191A1B", "text": "Назначен", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 900, "y": 36, "width": 184, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "48", "button": true, "text": "Открыть", "ink": "#191A1B" }
+      ]
+    },
+    {
+      "x": 4,
+      "y": 688,
+      "width": 1112,
+      "height": 116,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 28, "y": 28, "color": "#191A1B", "text": "Продуктовая линейка", "size": 18, "weight": 600 },
+        { "x": 28, "y": 64, "color": "#616368", "text": "Диагностика    ·    30 минут    ·    2 попытки", "size": 14 },
+        { "x": 526, "y": 48, "color": "#191A1B", "text": "До 26 декабря", "size": 15, "weight": 500 },
+        {
+          "x": 716,
+          "y": 44,
+          "width": 140,
+          "height": 28,
+          "label": "Статус · Назначен",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 124, "color": "#191A1B", "text": "Назначен", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 900, "y": 36, "width": 184, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "48", "button": true, "text": "Открыть", "ink": "#191A1B" }
+      ]
+    }
+  ]
+}

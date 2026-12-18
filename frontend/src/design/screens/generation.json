@@ -1,0 +1,183 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Генерация вопросов", "size": 32, "weight": 500 },
+    { "x": 892, "y": 4, "width": 220, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "22", "button": true, "text": "История генераций", "ink": "#191A1B" },
+    {
+      "x": 0,
+      "y": 80,
+      "width": 428,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры генерации",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры генерации", "size": 18, "weight": 600 },
+        { "x": 24, "y": 82, "color": "#191A1B", "text": "Документ", "size": 15, "weight": 500, "action": "source:0" },
+        { "x": 24, "y": 114, "width": 92, "height": 3, "radius": 2, "color": "#191A1B" },
+        { "x": 165, "y": 82, "color": "#616368", "text": "Текст", "size": 15, "weight": 500, "action": "source:1" },
+        { "x": 274, "y": 82, "color": "#616368", "text": "Тема", "size": 15, "weight": 500, "action": "source:2" },
+        { "x": 24, "y": 117, "width": 380, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 144, "color": "#191A1B", "text": "Документ", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 170,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Документ",
+          "field": {
+            "key": "genSource",
+            "placeholder": "Источник",
+            "choices": [
+              "Регламент возвратов · v3",
+              "Общение с клиентами · v4",
+              "Инструкция оператора · v5",
+              "Правила доставки · v6",
+              "Стандарты сервиса · v7",
+              "Каталог продуктов · v8",
+              "Программа лояльности · v9"
+            ],
+            "caption": "Документ",
+            "value": "Регламент возвратов · v3"
+          }
+        },
+        { "x": 24, "y": 236, "color": "#191A1B", "text": "Тема", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 262,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Тема",
+          "field": {
+            "key": "genTopic",
+            "placeholder": "Выберите тему",
+            "choices": [
+              "Возврат товаров",
+              "Работа с обращениями",
+              "Правила доставки",
+              "Общение с клиентом",
+              "Программа лояльности"
+            ],
+            "caption": "Тема",
+            "value": "Возврат товаров"
+          }
+        },
+        { "x": 24, "y": 328, "color": "#191A1B", "text": "Тип ответа", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 354,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Тип ответа",
+          "field": {
+            "key": "genKind",
+            "placeholder": "Выберите тип",
+            "choices": [
+              "Один вариант",
+              "Несколько вариантов",
+              "Открытый ответ"
+            ],
+            "caption": "Тип ответа",
+            "value": "Один вариант"
+          }
+        },
+        { "x": 24, "y": 420, "color": "#191A1B", "text": "Сложность", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 446,
+          "width": 208,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Сложность",
+          "field": {
+            "key": "genLevel",
+            "placeholder": "Уровень",
+            "choices": [
+              "Низкая",
+              "Средняя",
+              "Высокая"
+            ],
+            "caption": "Сложность",
+            "value": "Средняя"
+          }
+        },
+        { "x": 248, "y": 420, "color": "#191A1B", "text": "Вопросов", "size": 14, "weight": 500 },
+        {
+          "x": 248,
+          "y": 446,
+          "width": 156,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Вопросов",
+          "field": {
+            "key": "genN",
+            "placeholder": "От 1 до 12",
+            "choices": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ],
+            "caption": "Вопросов",
+            "value": "4"
+          }
+        },
+        { "x": 24, "y": 512, "color": "#191A1B", "text": "Инструкции для ИИ", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 538,
+          "width": 380,
+          "height": 84,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Инструкции для ИИ",
+          "field": { "key": "genInstructions", "placeholder": "Например, используйте ситуации из работы с клиентами", "caption": "Инструкции для ИИ", "area": true }
+        },
+        { "x": 24, "y": 674, "width": 380, "height": 48, "radius": 8, "color": "#202123", "action": "generate", "button": true, "text": "Создать вопросы", "ink": "#FFFFFF" }
+      ]
+    },
+    {
+      "x": 448,
+      "y": 80,
+      "width": 664,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Вопросы",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Вопросы", "size": 18, "weight": 600 },
+        { "x": 300, "y": 268, "width": 64, "height": 64, "radius": 16, "color": "#F4F4F5" },
+        { "x": 323, "y": 291, "width": 18, "height": 18, "color": "#191A1B", "icon": "FilePenLine" },
+        { "x": 48, "y": 356, "width": 568, "color": "#191A1B", "text": "Здесь появятся вопросы", "size": 19, "weight": 600, "align": "center" },
+        { "x": 48, "y": 398, "width": 568, "color": "#616368", "text": "Выберите источник и нажмите «Создать вопросы»", "size": 15, "align": "center" }
+      ]
+    }
+  ]
+}

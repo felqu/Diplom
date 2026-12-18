@@ -1,0 +1,76 @@
+{
+  "width": 336,
+  "height": 268,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 20, "y": 16, "color": "#616368", "text": "Исходный документ", "size": 14, "weight": 500 },
+    { "x": 16, "y": 48, "width": 304, "height": 1, "color": "#E1E2E4" },
+    {
+      "x": 8,
+      "y": 56,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "color": "#F0F0F1",
+      "action": "close",
+      "label": "Регламент возвратов",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "CircleCheck" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Регламент возвратов", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 96,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Общение с клиентами",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Общение с клиентами", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 136,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Инструкция оператора",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Инструкция оператора", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 176,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Правила доставки",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Правила доставки", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 216,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "close",
+      "label": "Стандарты сервиса",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Circle" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Стандарты сервиса", "size": 15 }
+      ]
+    }
+  ]
+}

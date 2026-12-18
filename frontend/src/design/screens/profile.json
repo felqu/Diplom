@@ -1,0 +1,156 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Личный профиль", "size": 32, "weight": 500 },
+    {
+      "x": 4,
+      "y": 112,
+      "width": 704,
+      "height": 712,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Персональные данные",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Персональные данные", "size": 18, "weight": 600 },
+        { "x": 28, "y": 80, "color": "#191A1B", "text": "Имя", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 108,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Имя",
+          "field": { "key": "4.Имя", "placeholder": "Имя", "value": "Анна" }
+        },
+        { "x": 360, "y": 80, "color": "#191A1B", "text": "Фамилия", "size": 14, "weight": 500 },
+        {
+          "x": 360,
+          "y": 108,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Фамилия",
+          "field": { "key": "4.Фамилия", "placeholder": "Фамилия", "value": "Корнеева" }
+        },
+        { "x": 28, "y": 180, "color": "#191A1B", "text": "Рабочая почта", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 208,
+          "width": 644,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Рабочая почта",
+          "field": { "key": "4.Рабочая почта", "placeholder": "Рабочая почта", "value": "a.korneeva@example.ru" }
+        },
+        { "x": 28, "y": 280, "color": "#191A1B", "text": "Роль", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 308,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Роль",
+          "field": { "key": "4.Роль", "placeholder": "Роль", "value": "Специалист" }
+        },
+        { "x": 360, "y": 280, "color": "#191A1B", "text": "Группа", "size": 14, "weight": 500 },
+        {
+          "x": 360,
+          "y": 308,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Группа",
+          "field": { "key": "4.Группа", "placeholder": "Группа", "value": "Контроль качества" }
+        },
+        {
+          "x": 28,
+          "y": 380,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "label": "Получать письма о новых назначениях",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 60, "y": 380, "color": "#191A1B", "text": "Получать письма о новых назначениях", "size": 15, "weight": 500 },
+        { "x": 28, "y": 616, "width": 646, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 640, "width": 120, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "16", "button": true, "text": "Отмена", "ink": "#191A1B" },
+        { "x": 416, "y": 640, "width": 256, "height": 44, "radius": 8, "color": "#202123", "action": "saved", "button": true, "text": "Сохранить изменения", "ink": "#FFFFFF" }
+      ]
+    },
+    {
+      "x": 728,
+      "y": 112,
+      "width": 388,
+      "height": 336,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Безопасность",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Безопасность", "size": 18, "weight": 600 },
+        {
+          "x": 24,
+          "y": 72,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "pass",
+          "label": "Пароль и вход",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "KeyRound" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Пароль и вход", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Сменить пароль", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 152,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "notifPrefs",
+          "label": "Уведомления",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Bell" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Уведомления", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Параметры оповещений", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 232,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "logout",
+          "label": "Завершить сеанс",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "LogOut" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Завершить сеанс", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Выйти из системы", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        }
+      ]
+    }
+  ]
+}

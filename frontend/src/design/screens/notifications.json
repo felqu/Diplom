@@ -1,0 +1,148 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Уведомления", "size": 32, "weight": 500 },
+    { "x": 868, "y": 4, "width": 244, "height": 44, "radius": 8, "color": "#202123", "action": "read", "button": true, "text": "Отметить прочитанными", "ink": "#FFFFFF" },
+    { "x": 0, "y": 132, "width": 1112, "height": 1, "color": "#E1E2E4" },
+    { "x": 0, "y": 92, "color": "#191A1B", "text": "Все  8", "size": 15, "weight": 500 },
+    { "x": 0, "y": 132, "width": 60, "height": 2, "radius": 1, "color": "#191A1B" },
+    { "x": 88, "y": 92, "color": "#616368", "text": "Непрочитанные  3", "size": 15, "weight": 500 },
+    { "x": 260, "y": 92, "color": "#616368", "text": "Назначения", "size": 15, "weight": 500 },
+    { "x": 384, "y": 92, "color": "#616368", "text": "Система", "size": 15, "weight": 500 },
+    {
+      "x": 4,
+      "y": 160,
+      "width": 1112,
+      "height": 660,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        {
+          "x": 28,
+          "y": 16,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "48",
+          "label": "Новый тест назначен",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ClipboardList" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Новый тест назначен", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Стандарты сервиса", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 38, "color": "#616368", "text": "Сегодня, 14:30", "size": 14 },
+        { "x": 1062, "y": 42, "width": 9, "height": 9, "radius": 5, "color": "#202123" },
+        { "x": 28, "y": 92, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 104,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "23",
+          "label": "Готовы черновики вопросов",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FilePenLine" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Готовы черновики вопросов", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "18 вопросов по регламенту возвратов", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 128, "color": "#616368", "text": "15 дек 2026", "size": 14 },
+        { "x": 1062, "y": 132, "width": 9, "height": 9, "radius": 5, "color": "#202123" },
+        { "x": 28, "y": 182, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 196,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "47",
+          "label": "До окончания теста остался день",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Clock" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "До окончания теста остался день", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Адаптация новичков", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 218, "color": "#616368", "text": "12 дек 2026", "size": 14 },
+        { "x": 1062, "y": 222, "width": 9, "height": 9, "radius": 5, "color": "#202123" },
+        { "x": 28, "y": 272, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 284,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "19",
+          "label": "Индексация завершена",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FileCheck" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Индексация завершена", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Правила доставки", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 308, "color": "#616368", "text": "10 дек 2026", "size": 14 },
+        { "x": 28, "y": 362, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 376,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "50",
+          "label": "Результаты доступны",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChartPie" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Результаты доступны", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Продуктовая линейка", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 398, "color": "#616368", "text": "8 дек 2026", "size": 14 },
+        { "x": 28, "y": 452, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 464,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "45",
+          "label": "Готов групповой отчёт",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "FileText" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Готов групповой отчёт", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Поддержка · линия 1", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 488, "color": "#616368", "text": "5 дек 2026", "size": 14 },
+        { "x": 28, "y": 542, "width": 1054, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 28,
+          "y": 556,
+          "width": 804,
+          "height": 64,
+          "radius": 8,
+          "action": "40",
+          "label": "Изменён срок сдачи",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Calendar" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Изменён срок сдачи", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Работа с возражениями", "size": 14 },
+            { "x": 786, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 910, "y": 578, "color": "#616368", "text": "3 дек 2026", "size": 14 }
+      ]
+    }
+  ]
+}

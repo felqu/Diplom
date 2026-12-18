@@ -1,0 +1,129 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Назначение № 1042", "size": 32, "weight": 500 },
+    { "x": 684, "y": 4, "width": 196, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "38", "button": true, "text": "К назначениям", "ink": "#191A1B", "icon": "ArrowLeft" },
+    { "x": 896, "y": 4, "width": 216, "height": 44, "radius": 8, "color": "#202123", "action": "extend", "button": true, "text": "Изменить срок", "ink": "#FFFFFF", "icon": "Calendar" },
+    {
+      "x": 0,
+      "y": 88,
+      "width": 1112,
+      "height": 296,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Данные назначения",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Данные назначения", "size": 18, "weight": 600 },
+        { "x": 940, "y": 30, "width": 8, "height": 8, "radius": 4, "color": "#8B8F95" },
+        { "x": 956, "y": 24, "color": "#191A1B", "text": "Не начато", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 88,
+          "width": 360,
+          "height": 46,
+          "label": "Тест и версия",
+          "items": [
+            { "x": 0, "y": 0, "width": 360, "color": "#616368", "text": "Тест и версия", "size": 13 },
+            { "x": 0, "y": 23, "width": 360, "color": "#191A1B", "text": "Стандарты сервиса · v3", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 406,
+          "y": 88,
+          "width": 338,
+          "height": 46,
+          "label": "Сотрудник",
+          "items": [
+            { "x": 0, "y": 0, "width": 338, "color": "#616368", "text": "Сотрудник", "size": 13 },
+            { "x": 0, "y": 23, "width": 338, "color": "#191A1B", "text": "Олег Смирнов · E-204", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 770,
+          "y": 88,
+          "width": 306,
+          "height": 46,
+          "label": "Исходная группа",
+          "items": [
+            { "x": 0, "y": 0, "width": 306, "color": "#616368", "text": "Исходная группа", "size": 13 },
+            { "x": 0, "y": 23, "width": 306, "color": "#191A1B", "text": "Поддержка · линия 1", "size": 15, "weight": 500 }
+          ]
+        },
+        { "x": 24, "y": 166, "width": 1064, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 24,
+          "y": 204,
+          "width": 200,
+          "height": 46,
+          "label": "Кто назначил",
+          "items": [
+            { "x": 0, "y": 0, "width": 200, "color": "#616368", "text": "Кто назначил", "size": 13 },
+            { "x": 0, "y": 23, "width": 200, "color": "#191A1B", "text": "Анна Корнеева", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 250,
+          "y": 204,
+          "width": 212,
+          "height": 46,
+          "label": "Доступ с",
+          "items": [
+            { "x": 0, "y": 0, "width": 212, "color": "#616368", "text": "Доступ с", "size": 13 },
+            { "x": 0, "y": 23, "width": 212, "color": "#191A1B", "text": "16.12.2026 10:00", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 476,
+          "y": 204,
+          "width": 202,
+          "height": 46,
+          "label": "Сдать до",
+          "items": [
+            { "x": 0, "y": 0, "width": 202, "color": "#616368", "text": "Сдать до", "size": 13 },
+            { "x": 0, "y": 23, "width": 202, "color": "#191A1B", "text": "22.12.2026 18:00", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 700,
+          "y": 204,
+          "width": 170,
+          "height": 46,
+          "label": "Максимум попыток",
+          "items": [
+            { "x": 0, "y": 0, "width": 170, "color": "#616368", "text": "Максимум попыток", "size": 13 },
+            { "x": 0, "y": 23, "width": 170, "color": "#191A1B", "text": "2", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 904,
+          "y": 204,
+          "width": 180,
+          "height": 46,
+          "label": "Время на попытку",
+          "items": [
+            { "x": 0, "y": 0, "width": 180, "color": "#616368", "text": "Время на попытку", "size": 13 },
+            { "x": 0, "y": 23, "width": 180, "color": "#191A1B", "text": "30 мин", "size": 15, "weight": 500 }
+          ]
+        }
+      ]
+    },
+    { "x": 0, "y": 428, "width": 482, "color": "#191A1B", "text": "Попытки сотрудника", "size": 21, "weight": 600 },
+    {
+      "x": 0,
+      "y": 486,
+      "width": 1112,
+      "height": 286,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 0, "y": 84, "width": 1112, "color": "#191A1B", "text": "Сотрудник ещё не начал тест", "size": 18, "weight": 600, "align": "center" },
+        { "x": 438, "y": 152, "width": 236, "height": 40, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "remind", "button": true, "text": "Напомнить о тесте", "ink": "#191A1B" }
+      ]
+    }
+  ]
+}

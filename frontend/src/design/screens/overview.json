@@ -1,0 +1,332 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Обзор назначений", "size": 32, "weight": 500 },
+    { "x": 900, "y": 4, "width": 212, "height": 44, "radius": 8, "color": "#202123", "action": "39", "button": true, "text": "Назначить тест", "ink": "#FFFFFF", "icon": "Plus" },
+    {
+      "x": 0,
+      "y": 78,
+      "width": 1112,
+      "height": 166,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        { "x": 24, "y": 18, "width": 380, "color": "#191A1B", "text": "Статистика назначений", "size": 18, "weight": 600 },
+        { "x": 24, "y": 62, "width": 263, "height": 9, "radius": 3, "color": "#A3A6AD" },
+        {
+          "x": 24,
+          "y": 90,
+          "width": 242,
+          "height": 64,
+          "action": "stat:0",
+          "label": "Не начато",
+          "items": [
+            { "x": 0, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#8B8F95" },
+            { "x": 16, "y": 0, "color": "#191A1B", "text": "Не начато", "size": 14, "weight": 500 },
+            { "x": 0, "y": 24, "color": "#191A1B", "text": "2", "size": 27, "weight": 500 },
+            { "x": 74, "y": 35, "color": "#616368", "text": "25%", "size": 14 },
+            { "x": 216, "y": 4, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 290, "y": 62, "width": 263, "height": 9, "radius": 3, "color": "#BD8439" },
+        {
+          "x": 296,
+          "y": 90,
+          "width": 242,
+          "height": 64,
+          "action": "stat:1",
+          "label": "В процессе",
+          "items": [
+            { "x": 0, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#94601D" },
+            { "x": 16, "y": 0, "color": "#94601D", "text": "В процессе", "size": 14, "weight": 500 },
+            { "x": 0, "y": 24, "color": "#191A1B", "text": "2", "size": 27, "weight": 500 },
+            { "x": 74, "y": 35, "color": "#616368", "text": "25%", "size": 14 },
+            { "x": 216, "y": 4, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 279, "y": 94, "width": 1, "height": 50, "color": "#E1E2E4" },
+        { "x": 556, "y": 62, "width": 396, "height": 9, "radius": 3, "color": "#397F67" },
+        {
+          "x": 568,
+          "y": 90,
+          "width": 242,
+          "height": 64,
+          "action": "stat:2",
+          "label": "Завершено",
+          "items": [
+            { "x": 0, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#247356" },
+            { "x": 16, "y": 0, "color": "#191A1B", "text": "Завершено", "size": 14, "weight": 500 },
+            { "x": 0, "y": 24, "color": "#191A1B", "text": "3", "size": 27, "weight": 500 },
+            { "x": 74, "y": 35, "color": "#616368", "text": "37,5%", "size": 14 },
+            { "x": 216, "y": 4, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 551, "y": 94, "width": 1, "height": 50, "color": "#E1E2E4" },
+        { "x": 955, "y": 62, "width": 130, "height": 9, "radius": 3, "color": "#B74C52" },
+        {
+          "x": 840,
+          "y": 90,
+          "width": 242,
+          "height": 64,
+          "action": "stat:3",
+          "label": "Провалено",
+          "items": [
+            { "x": 0, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#AA373B" },
+            { "x": 16, "y": 0, "color": "#AA373B", "text": "Провалено", "size": 14, "weight": 500 },
+            { "x": 0, "y": 24, "color": "#191A1B", "text": "1", "size": 27, "weight": 500 },
+            { "x": 74, "y": 35, "color": "#616368", "text": "12,5%", "size": 14 },
+            { "x": 216, "y": 4, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 823, "y": 94, "width": 1, "height": 50, "color": "#E1E2E4" },
+        {
+          "x": 871,
+          "y": 8,
+          "width": 232,
+          "height": 44,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Последние 24 часа",
+          "field": {
+            "key": "dashboard.range",
+            "placeholder": "Последние 24 часа",
+            "choices": [
+              "Последний час",
+              "Последние 24 часа",
+              "Последние 7 дней"
+            ],
+            "value": "Последние 24 часа"
+          }
+        }
+      ]
+    },
+    { "x": 0, "y": 274, "width": 444, "color": "#191A1B", "text": "Последние назначения", "size": 20, "weight": 600 },
+    { "x": 908, "y": 278, "width": 170, "color": "#191A1B", "text": "Все назначения", "size": 14, "weight": 500, "align": "right", "action": "38" },
+    { "x": 1094, "y": 278, "width": 18, "height": 18, "color": "#191A1B", "icon": "ChevronRight", "action": "38" },
+    {
+      "x": 0,
+      "y": 320,
+      "width": 1112,
+      "height": 270,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Последние назначения",
+      "items": [
+        { "x": 1, "y": 1, "width": 1110, "height": 41, "radius": 11, "color": "#F4F4F5" },
+        { "x": 1, "y": 30, "width": 1110, "height": 12, "color": "#F4F4F5" },
+        { "x": 24, "y": 12, "color": "#616368", "text": "Тест и версия", "size": 13, "weight": 500 },
+        { "x": 339, "y": 12, "color": "#616368", "text": "Сотрудник", "size": 13, "weight": 500 },
+        { "x": 584, "y": 12, "color": "#616368", "text": "Доступ с", "size": 13, "weight": 500 },
+        { "x": 742, "y": 12, "color": "#616368", "text": "Сдать до", "size": 13, "weight": 500 },
+        { "x": 916, "y": 12, "color": "#616368", "text": "Статус", "size": 13, "weight": 500 },
+        { "x": 0, "y": 42, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 1110,
+          "height": 55,
+          "action": "assignment:0",
+          "row": true,
+          "items": [
+            { "x": 24, "y": 18, "color": "#191A1B", "text": "Стандарты сервиса · v3", "size": 15, "weight": 500 },
+            { "x": 339, "y": 19, "color": "#323336", "text": "Олег Смирнов", "size": 14 },
+            { "x": 584, "y": 19, "color": "#323336", "text": "16.12.2026", "size": 14 },
+            { "x": 742, "y": 19, "color": "#323336", "text": "22.12.2026", "size": 14 },
+            { "x": 916, "y": 25, "width": 8, "height": 8, "radius": 4, "color": "#8B8F95" },
+            { "x": 932, "y": 19, "color": "#191A1B", "text": "Не начато", "size": 14, "weight": 500 },
+            { "x": 1068, "y": 18, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 0, "y": 99, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 100,
+          "width": 1110,
+          "height": 55,
+          "action": "assignment:1",
+          "row": true,
+          "items": [
+            { "x": 24, "y": 18, "color": "#191A1B", "text": "Адаптация новичков · v4", "size": 15, "weight": 500 },
+            { "x": 339, "y": 19, "color": "#323336", "text": "Алина Власова", "size": 14 },
+            { "x": 584, "y": 19, "color": "#323336", "text": "16.12.2026", "size": 14 },
+            { "x": 742, "y": 19, "color": "#323336", "text": "21.12.2026", "size": 14 },
+            { "x": 916, "y": 25, "width": 8, "height": 8, "radius": 4, "color": "#94601D" },
+            { "x": 932, "y": 19, "color": "#94601D", "text": "В процессе", "size": 14, "weight": 500 },
+            { "x": 1068, "y": 18, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 0, "y": 156, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 157,
+          "width": 1110,
+          "height": 55,
+          "action": "assignment:2",
+          "row": true,
+          "items": [
+            { "x": 24, "y": 18, "color": "#191A1B", "text": "Правила доставки · v3", "size": 15, "weight": 500 },
+            { "x": 339, "y": 19, "color": "#323336", "text": "Иван Соколов", "size": 14 },
+            { "x": 584, "y": 19, "color": "#323336", "text": "15.12.2026", "size": 14 },
+            { "x": 742, "y": 19, "color": "#323336", "text": "19.12.2026", "size": 14 },
+            { "x": 916, "y": 25, "width": 8, "height": 8, "radius": 4, "color": "#247356" },
+            { "x": 932, "y": 19, "color": "#191A1B", "text": "Завершено", "size": 14, "weight": 500 },
+            { "x": 1068, "y": 18, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        { "x": 0, "y": 213, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 214,
+          "width": 1110,
+          "height": 55,
+          "action": "assignment:3",
+          "row": true,
+          "items": [
+            { "x": 24, "y": 18, "color": "#191A1B", "text": "Программа лояльности · v2", "size": 15, "weight": 500 },
+            { "x": 339, "y": 19, "color": "#323336", "text": "Вера Белова", "size": 14 },
+            { "x": 584, "y": 19, "color": "#323336", "text": "14.12.2026", "size": 14 },
+            { "x": 742, "y": 19, "color": "#323336", "text": "18.12.2026", "size": 14 },
+            { "x": 916, "y": 25, "width": 8, "height": 8, "radius": 4, "color": "#AA373B" },
+            { "x": 932, "y": 19, "color": "#AA373B", "text": "Провалено", "size": 14, "weight": 500 },
+            { "x": 1068, "y": 18, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        }
+      ]
+    },
+    { "x": 0, "y": 620, "width": 420, "color": "#191A1B", "text": "Все сервисы", "size": 20, "weight": 600 },
+    {
+      "x": 0,
+      "y": 666,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "17",
+      "label": "База знаний",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "BookOpen" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "База знаний", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 282,
+      "y": 666,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "21",
+      "label": "Генерация с ИИ",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "FilePenLine" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Генерация с ИИ", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 564,
+      "y": 666,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "25",
+      "label": "Банк вопросов",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "Layers" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Банк вопросов", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 846,
+      "y": 666,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "30",
+      "label": "Калибровка",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "ChartSpline" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Калибровка", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 748,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "31",
+      "label": "Тесты",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "ClipboardList" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Тесты", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 282,
+      "y": 748,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "38",
+      "label": "Назначения",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "CalendarDays" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Назначения", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 564,
+      "y": 748,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "41",
+      "label": "Результаты",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "ChartNoAxesColumn" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Результаты", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    },
+    {
+      "x": 846,
+      "y": 748,
+      "width": 266,
+      "height": 68,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "action": "45",
+      "label": "Отчёты",
+      "items": [
+        { "x": 20, "y": 25, "width": 18, "height": 18, "color": "#191A1B", "icon": "FileChartColumn" },
+        { "x": 54, "y": 24, "color": "#191A1B", "text": "Отчёты", "size": 15, "weight": 500 },
+        { "x": 228, "y": 25, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+      ]
+    }
+  ]
+}

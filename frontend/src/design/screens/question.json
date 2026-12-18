@@ -1,0 +1,259 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Карточка вопроса", "size": 32, "weight": 500 },
+    { "x": 682, "y": 4, "width": 194, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "25", "button": true, "text": "К банку вопросов", "ink": "#191A1B", "icon": "ArrowLeft" },
+    { "x": 892, "y": 4, "width": 220, "height": 44, "radius": 8, "color": "#202123", "action": "editQuestion", "button": true, "text": "Новая редакция", "ink": "#FFFFFF" },
+    {
+      "x": 0,
+      "y": 80,
+      "width": 732,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры вопроса",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры вопроса", "size": 18, "weight": 600 },
+        {
+          "x": 550,
+          "y": 21,
+          "width": 168,
+          "height": 28,
+          "label": "Статус · Генерация ИИ",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#FFFFFF", "border": "#616368" },
+            { "x": 16, "y": 5, "width": 152, "color": "#616368", "text": "Генерация ИИ", "size": 14, "weight": 500 }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 76,
+          "width": 684,
+          "height": 648,
+          "label": "Редакция вопроса",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "Формулировка", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 26,
+              "width": 684,
+              "height": 90,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Формулировка",
+              "items": [
+                { "x": 14, "y": 11, "width": 658, "color": "#616368", "text": "В какой срок клиент может вернуть товар по регламенту магазина?", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 130, "color": "#191A1B", "text": "Тема", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 156,
+              "width": 334,
+              "height": 42,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Тема",
+              "items": [
+                { "x": 304, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" },
+                { "x": 14, "y": 12, "width": 280, "color": "#616368", "text": "Возврат товаров", "size": 14 }
+              ]
+            },
+            { "x": 350, "y": 130, "color": "#191A1B", "text": "Тип ответа", "size": 14, "weight": 500 },
+            {
+              "x": 350,
+              "y": 156,
+              "width": 334,
+              "height": 42,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Тип ответа",
+              "items": [
+                { "x": 304, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" },
+                { "x": 14, "y": 12, "width": 280, "color": "#616368", "text": "Один вариант", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 216, "color": "#191A1B", "text": "Варианты ответа", "size": 14, "weight": 500 },
+            { "x": 418, "y": 217, "width": 266, "color": "#616368", "text": "Отмечен ключ ответа", "size": 13, "align": "right" },
+            { "x": 0, "y": 258, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "label": "Выбрать" },
+            {
+              "x": 30,
+              "y": 246,
+              "width": 304,
+              "height": 48,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Вариант 1",
+              "items": [
+                { "x": 14, "y": 15, "width": 278, "color": "#616368", "text": "В течение 7 дней", "size": 14 }
+              ]
+            },
+            {
+              "x": 350,
+              "y": 258,
+              "width": 20,
+              "height": 20,
+              "radius": 10,
+              "color": "#202123",
+              "label": "Выбрать",
+              "items": [
+                { "x": 6, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#FFFFFF" }
+              ]
+            },
+            {
+              "x": 380,
+              "y": 246,
+              "width": 304,
+              "height": 48,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Вариант 2",
+              "items": [
+                { "x": 14, "y": 15, "width": 278, "color": "#616368", "text": "В течение 14 дней", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 322, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "label": "Выбрать" },
+            {
+              "x": 30,
+              "y": 310,
+              "width": 304,
+              "height": 48,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Вариант 3",
+              "items": [
+                { "x": 14, "y": 15, "width": 278, "color": "#616368", "text": "В течение 30 дней", "size": 14 }
+              ]
+            },
+            { "x": 350, "y": 322, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "label": "Выбрать" },
+            {
+              "x": 380,
+              "y": 310,
+              "width": 304,
+              "height": 48,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Вариант 4",
+              "items": [
+                { "x": 14, "y": 15, "width": 278, "color": "#616368", "text": "В день покупки", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 430, "color": "#191A1B", "text": "Критерии оценивания", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 456,
+              "width": 684,
+              "height": 60,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Критерии оценивания",
+              "items": [
+                { "x": 14, "y": 11, "width": 658, "color": "#616368", "text": "Указан срок 14 дней с момента получения товара.", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 534, "color": "#191A1B", "text": "Различение a", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 560,
+              "width": 217.333,
+              "height": 42,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Различение a",
+              "items": [
+                { "x": 14, "y": 12, "width": 191.333, "color": "#616368", "text": "1.24", "size": 14 }
+              ]
+            },
+            { "x": 233.333, "y": 534, "color": "#191A1B", "text": "Трудность b", "size": 14, "weight": 500 },
+            {
+              "x": 233.333,
+              "y": 560,
+              "width": 217.333,
+              "height": 42,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Трудность b",
+              "items": [
+                { "x": 14, "y": 12, "width": 191.333, "color": "#616368", "text": "-0.42", "size": 14 }
+              ]
+            },
+            { "x": 466.667, "y": 534, "color": "#191A1B", "text": "Версия калибровки", "size": 14, "weight": 500 },
+            {
+              "x": 466.667,
+              "y": 560,
+              "width": 217.333,
+              "height": 42,
+              "radius": 8,
+              "color": "#F4F4F5",
+              "border": "#E1E2E4",
+              "label": "Поле · Версия калибровки",
+              "items": [
+                { "x": 14, "y": 12, "width": 191.333, "color": "#616368", "text": "2026.12", "size": 14 }
+              ]
+            },
+            { "x": 0, "y": 622, "width": 224, "color": "#616368", "text": "ID вопроса   Q-1248", "size": 13 },
+            { "x": 228, "y": 622, "width": 224, "color": "#616368", "text": "ID редакции   V-3642", "size": 13 },
+            { "x": 456, "y": 622, "width": 224, "color": "#616368", "text": "Номер версии   3", "size": 13 }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 752,
+      "y": 80,
+      "width": 360,
+      "height": 266,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Действия",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Действия", "size": 18, "weight": 600 },
+        {
+          "x": 24,
+          "y": 72,
+          "width": 312,
+          "height": 64,
+          "radius": 8,
+          "action": "28",
+          "label": "История вопроса",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "History" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "История вопроса", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Редакция 3", "size": 14 },
+            { "x": 292, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "width": 312,
+          "height": 64,
+          "radius": 8,
+          "action": "30",
+          "label": "Калибровка",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChartSpline" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Калибровка", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "IRT 2PL · MML и EM", "size": 14 },
+            { "x": 292, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        }
+      ]
+    }
+  ]
+}

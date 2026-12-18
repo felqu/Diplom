@@ -1,0 +1,188 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Результаты", "size": 32, "weight": 500 },
+    { "x": 868, "y": 4, "width": 244, "height": 44, "radius": 8, "color": "#202123", "action": "45", "button": true, "text": "Создать отчёт", "ink": "#FFFFFF" },
+    {
+      "x": 0,
+      "y": 96,
+      "width": 536,
+      "height": 44,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "action": "search",
+      "label": "Поиск по списку",
+      "items": [
+        { "x": 16, "y": 14, "width": 18, "height": 18, "color": "#616368", "icon": "Search" },
+        { "x": 50, "y": 14, "color": "#616368", "text": "Поиск по сотруднику или тесту", "size": 15 }
+      ]
+    },
+    { "x": 552, "y": 96, "width": 212, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "groups", "button": true, "text": "Все группы", "ink": "#191A1B", "icon": "ListFilter" },
+    { "x": 780, "y": 96, "width": 156, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "groups", "button": true, "text": "Фильтры", "ink": "#191A1B", "icon": "SlidersHorizontal" },
+    { "x": 952, "y": 96, "width": 160, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "export", "button": true, "text": "Экспорт", "ink": "#191A1B", "icon": "Download" },
+    {
+      "x": 0,
+      "y": 164,
+      "width": 1112,
+      "height": 580,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Таблица · Сотрудник",
+      "items": [
+        { "x": 0, "y": 0, "width": 1112, "height": 48, "radius": 12, "color": "#F4F4F5" },
+        { "x": 0, "y": 24, "width": 1110, "height": 25, "color": "#F4F4F5" },
+        { "x": 24, "y": 16, "width": 220, "color": "#616368", "text": "Сотрудник", "size": 13, "weight": 500 },
+        { "x": 270, "y": 16, "width": 260, "color": "#616368", "text": "Тест", "size": 13, "weight": 500 },
+        { "x": 552, "y": 16, "width": 124, "color": "#616368", "text": "Оценка θ", "size": 13, "weight": 500, "align": "right" },
+        { "x": 700, "y": 16, "width": 132, "color": "#616368", "text": "Ошибка SE", "size": 13, "weight": 500, "align": "right" },
+        { "x": 854, "y": 16, "width": 160, "color": "#616368", "text": "Результат", "size": 13, "weight": 500 },
+        { "x": 0, "y": 48, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 68, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 78, "width": 36, "color": "#323336", "text": "ОС", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 76, "width": 188, "color": "#191A1B", "text": "Олег Смирнов", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 76, "width": 272, "color": "#323336", "text": "Стандарты сервиса", "size": 14 },
+        { "x": 552, "y": 76, "width": 124, "color": "#323336", "text": "0,62", "size": 14, "align": "right" },
+        { "x": 700, "y": 76, "width": 132, "color": "#323336", "text": "0,30", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 72,
+          "width": 68,
+          "height": 28,
+          "label": "Статус · Сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 52, "color": "#191A1B", "text": "Сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 78, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 124, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 144, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 154, "width": 36, "color": "#323336", "text": "АВ", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 152, "width": 188, "color": "#191A1B", "text": "Алина Власова", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 152, "width": 272, "color": "#323336", "text": "Адаптация новичков", "size": 14 },
+        { "x": 552, "y": 152, "width": 124, "color": "#323336", "text": "0,63", "size": 14, "align": "right" },
+        { "x": 700, "y": 152, "width": 132, "color": "#323336", "text": "0,31", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 148,
+          "width": 68,
+          "height": 28,
+          "label": "Статус · Сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 52, "color": "#191A1B", "text": "Сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 154, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 200, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 220, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 230, "width": 36, "color": "#323336", "text": "ИС", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 228, "width": 188, "color": "#191A1B", "text": "Иван Соколов", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 228, "width": 272, "color": "#323336", "text": "Работа с возражениями", "size": 14 },
+        { "x": 552, "y": 228, "width": 124, "color": "#323336", "text": "−0,37", "size": 14, "align": "right" },
+        { "x": 700, "y": 228, "width": 132, "color": "#323336", "text": "0,32", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 224,
+          "width": 88,
+          "height": 28,
+          "label": "Статус · Не сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#A92F35" },
+            { "x": 16, "y": 6, "width": 72, "color": "#A92F35", "text": "Не сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 230, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 276, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 296, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 306, "width": 36, "color": "#323336", "text": "ВБ", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 304, "width": 188, "color": "#191A1B", "text": "Вера Белова", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 304, "width": 272, "color": "#323336", "text": "Правила доставки", "size": 14 },
+        { "x": 552, "y": 304, "width": 124, "color": "#323336", "text": "0,65", "size": 14, "align": "right" },
+        { "x": 700, "y": 304, "width": 132, "color": "#323336", "text": "0,33", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 300,
+          "width": 120,
+          "height": 28,
+          "label": "Статус · Диагностика",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#FFFFFF", "border": "#616368" },
+            { "x": 16, "y": 6, "width": 104, "color": "#616368", "text": "Диагностика", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 306, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 352, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 372, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 382, "width": 36, "color": "#323336", "text": "ПВ", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 380, "width": 188, "color": "#191A1B", "text": "Павел Волков", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 380, "width": 272, "color": "#323336", "text": "Продуктовая линейка", "size": 14 },
+        { "x": 552, "y": 380, "width": 124, "color": "#323336", "text": "0,66", "size": 14, "align": "right" },
+        { "x": 700, "y": 380, "width": 132, "color": "#323336", "text": "0,34", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 376,
+          "width": 68,
+          "height": 28,
+          "label": "Статус · Сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 52, "color": "#191A1B", "text": "Сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 382, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 428, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 448, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 458, "width": 36, "color": "#323336", "text": "ЛО", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 456, "width": 188, "color": "#191A1B", "text": "Лидия Орлова", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 456, "width": 272, "color": "#323336", "text": "Программа лояльности", "size": 14 },
+        { "x": 552, "y": 456, "width": 124, "color": "#323336", "text": "0,67", "size": 14, "align": "right" },
+        { "x": 700, "y": 456, "width": 132, "color": "#323336", "text": "0,35", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 452,
+          "width": 68,
+          "height": 28,
+          "label": "Статус · Сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 52, "color": "#191A1B", "text": "Сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 458, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" },
+        { "x": 0, "y": 504, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 524, "width": 36, "height": 36, "radius": 18, "color": "#F0F0F1" },
+        { "x": 24, "y": 534, "width": 36, "color": "#323336", "text": "МК", "size": 13, "weight": 500, "align": "center" },
+        { "x": 72, "y": 532, "width": 188, "color": "#191A1B", "text": "Марк Котов", "size": 15, "weight": 500, "action": "42" },
+        { "x": 270, "y": 532, "width": 272, "color": "#323336", "text": "Возврат товаров", "size": 14 },
+        { "x": 552, "y": 532, "width": 124, "color": "#323336", "text": "0,68", "size": 14, "align": "right" },
+        { "x": 700, "y": 532, "width": 132, "color": "#323336", "text": "0,36", "size": 14, "align": "right" },
+        {
+          "x": 856,
+          "y": 528,
+          "width": 68,
+          "height": 28,
+          "label": "Статус · Сдан",
+          "items": [
+            { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+            { "x": 16, "y": 6, "width": 52, "color": "#191A1B", "text": "Сдан", "size": 14, "weight": 500 }
+          ]
+        },
+        { "x": 1070, "y": 534, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "42" }
+      ]
+    },
+    { "x": 6, "y": 776, "color": "#616368", "text": "Показано 7 из 31", "size": 14 },
+    { "x": 828, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "‹", "ink": "#191A1B" },
+    { "x": 868, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#202123", "button": true, "text": "1", "ink": "#FFFFFF" },
+    { "x": 908, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "2", "ink": "#191A1B" },
+    { "x": 948, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "3", "ink": "#191A1B" },
+    { "x": 988, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "…", "ink": "#191A1B" },
+    { "x": 1028, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "5", "ink": "#191A1B" },
+    { "x": 1068, "y": 768, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "button": true, "text": "›", "ink": "#191A1B" }
+  ]
+}
