@@ -1,2 +1,8 @@
 # Задачи без отдельной настройки используют LLM_DEFAULT_PROVIDER и LLM_DEFAULT_MODEL.
-tasks: {}
+tasks:
+  draft:
+    provider: local
+    model: "qwen3:8b"
+  review:
+    provider: zai
+    model: "glm-4.5"

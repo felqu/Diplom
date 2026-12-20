@@ -1,5 +1,10 @@
 name: learning-platform
 
+x-llm-defaults: &llm-defaults
+  LLM_CONFIG_PATH: /app/config/llm.yaml
+  LLM_DEFAULT_PROVIDER: ${LLM_DEFAULT_PROVIDER:-}
+  LLM_DEFAULT_MODEL: ${LLM_DEFAULT_MODEL:-}
+
 x-postgres: &postgres
   image: postgres:18
   healthcheck:
@@ -51,7 +56,10 @@ services:
 
   identity-organization-service:
     build: ./services/identity-organization-service
+    volumes:
+      - ./services/identity-organization-service/config/llm.yaml:/app/config/llm.yaml:ro
     environment:
+      <<: *llm-defaults
       DATABASE_URL: postgresql://identity:${IDENTITY_PASSWORD:-identity_dev}@identity-db/identity_organization
     depends_on:
       identity-db:
@@ -59,7 +67,10 @@ services:
 
   assessment-testing-service:
     build: ./services/assessment-testing-service
+    volumes:
+      - ./services/assessment-testing-service/config/llm.yaml:/app/config/llm.yaml:ro
     environment:
+      <<: *llm-defaults
       DATABASE_URL: postgresql://assessment:${ASSESSMENT_PASSWORD:-assessment_dev}@assessment-db/assessment_testing
       IDENTITY_ORGANIZATION_SERVICE_URL: http://identity-organization-service:8000
       CAT_MIN_ANSWERS: ${CAT_MIN_ANSWERS:-5}
@@ -77,9 +88,11 @@ services:
       context: ./services/knowledge-ai-service
       additional_contexts:
         llm_client: ./libs/llm-client
+    volumes:
+      - ./services/knowledge-ai-service/config/llm.yaml:/app/config/llm.yaml:ro
     environment:
+      <<: *llm-defaults
       DATABASE_URL: postgresql://knowledge:${KNOWLEDGE_PASSWORD:-knowledge_dev}@knowledge-db/knowledge_ai
-      LLM_ROUTES: ${KNOWLEDGE_LLM_ROUTES:-}
       LLM_TIMEOUT: ${KNOWLEDGE_LLM_TIMEOUT:-60}
       LOCAL_LLM_BASE_URL: ${LOCAL_LLM_BASE_URL:-http://host.docker.internal:11434}
       LOCAL_LLM_API_KEY: ${LOCAL_LLM_API_KEY:-}

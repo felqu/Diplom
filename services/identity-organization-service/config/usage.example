@@ -1,0 +1,4 @@
+with LLMClient.from_env() as client:
+    draft = client.generate(text, task="draft")
+    review = client.generate(draft, task="review")
+    summary = client.generate(text)
