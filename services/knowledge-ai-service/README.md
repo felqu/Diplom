@@ -4,12 +4,6 @@
 
 ## Модели для задач сервиса
 
-Сервис подключает [общую библиотеку llm-client](../../libs/llm-client/). В Docker Compose переменная `KNOWLEDGE_LLM_ROUTES` из корневого `.env` передаётся этому сервису как `LLM_ROUTES`. Пример раздельной настройки генерации и проверки вопросов для будущих вызовов `client.generate(..., task="draft")` и `client.generate(..., task="review")` приведён ниже.
+[Настройки сервиса](config/llm.yaml) определяют модель для каждой задачи [общего LLM-клиента](../../libs/llm-client/). Для черновика (`draft`) указан локальный сервер с `qwen3:8b`. Для проверки (`review`) выбран Z.ai с `glm-4.5`. При вызове `review` текст отправляется в Z.ai, потребуется `ZAI_API_KEY`. Для локальной проверки замените в YAML провайдера и модель этой задачи.
 
-```dotenv
-KNOWLEDGE_LLM_ROUTES='{"draft":{"provider":"local","model":"qwen3:8b"},"review":{"provider":"zai","model":"glm-4.5"}}'
-KNOWLEDGE_LLM_TIMEOUT=60
-LOCAL_LLM_BASE_URL=http://host.docker.internal:11434
-```
-
-Для примера задайте `ZAI_API_KEY` и выберите доступные модели. Для нативного интерфейса Ollama используйте `OLLAMA_BASE_URL` и при необходимости `OLLAMA_API_KEY`. Без настроенных моделей сервис запускается и отвечает на `/health`. Вне Compose задавайте `LLM_ROUTES` и `LLM_TIMEOUT` в окружении процесса.
+В Compose клиент получает путь к файлу сервиса автоматически. Для остальных задач используются `LLM_DEFAULT_PROVIDER` и `LLM_DEFAULT_MODEL` из корневого `.env`. Адрес локального сервера по умолчанию внутри контейнера — `http://host.docker.internal:11434`. Для изменения таймаута укажите `KNOWLEDGE_LLM_TIMEOUT` в секундах. Служебный `GET /health` работает без подключения к моделям.

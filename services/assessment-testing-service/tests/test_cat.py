@@ -3,8 +3,8 @@ from uuid import uuid4
 
 import pytest
 
-from assessment_testing_service.application.attempts import AttemptError, grade
-from assessment_testing_service.domain.cat import Item, Policy, decide, estimate
+from assessment_testing_service.attempts import AttemptError, grade
+from assessment_testing_service.cat import Item, Policy, decide, estimate
 
 
 def test_information_and_probability():
@@ -24,12 +24,27 @@ def test_invalid_parameters(a, b):
 
 def test_estimation_is_symmetric_and_finite():
     item = Item(uuid4(), uuid4(), 1, 0)
-    assert estimate([]) is None
-    assert estimate([(item, True), (item, False)]) == pytest.approx((0, 2**0.5))
+    assert estimate([]) == (0, 1)
+    assert estimate([(item, True)]) == pytest.approx((0.4132419283, 0.9106212762))
+    assert estimate([(item, True), (item, False)]) == pytest.approx((0, 0.8354727691))
     high, se = estimate([(item, True)] * 10)
     low, other_se = estimate([(item, False)] * 10)
     assert high > 0 and high == pytest.approx(-low)
     assert isfinite(se) and se == pytest.approx(other_se)
+
+
+def test_unlikely_answer_keeps_finite_posterior():
+    item = Item(uuid4(), uuid4(), 1, 1000)
+    # При b >> θ правдоподобие верного ответа пропорционально exp(θ).
+    assert estimate([(item, True)]) == pytest.approx((1, 1))
+
+
+def test_capped_topic_still_required_and_skip_does_not_cover_it():
+    a, b, c = [Item(uuid4(), uuid4(), 1, 0) for _ in range(3)]
+    result = decide([a, b, c], {a.id: True, b.id: None}, Policy(1, 3, 1), unavailable={c.id})
+    assert result.reason == "exhausted"
+    assert not result.requirements_met
+    assert (result.theta, result.se) == pytest.approx(estimate([(a, True)]))
 
 
 def test_different_answers_lead_to_different_items():

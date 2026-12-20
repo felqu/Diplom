@@ -3,13 +3,12 @@ from typing import Annotated
 from uuid import UUID
 
 import httpx
-import psycopg
 from fastapi import Depends, FastAPI, Header, HTTPException
-from psycopg.rows import dict_row
 from pydantic import BaseModel, ConfigDict, PositiveInt
 
-from .application.attempts import AttemptError, Submission, advance, start
-from .domain.cat import Policy
+from .attempts import AttemptError, Submission, advance, start
+from .cat import Policy
+from .database import sessions
 
 app = FastAPI(title="assessment-testing-service", version="0.2.0")
 policy = Policy(
@@ -45,7 +44,7 @@ class Answer(BaseModel):
 
 def transaction(operation, *args):
     try:
-        with psycopg.connect(os.environ["DATABASE_URL"], row_factory=dict_row) as db:
+        with sessions().begin() as db:
             return operation(db, *args)
     except AttemptError as exc:
         raise HTTPException(exc.status, str(exc)) from exc

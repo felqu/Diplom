@@ -52,7 +52,6 @@ services:
       POSTGRES_PASSWORD: ${ASSESSMENT_PASSWORD:-assessment_dev}
     volumes:
       - assessment-data:/var/lib/postgresql
-      - ./services/assessment-testing-service/migrations:/docker-entrypoint-initdb.d:ro
 
   identity-organization-service:
     build: ./services/identity-organization-service

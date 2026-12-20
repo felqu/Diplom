@@ -1,6 +1,49 @@
--- PostgreSQL 18. Применять к пустой базе assessment_testing.
-BEGIN;
+"""Исходная схема PostgreSQL с правилами публикации и неизменности банка."""
 
+import sqlalchemy as sa
+from alembic import context, op
+
+revision = "001"
+down_revision = None
+
+TABLES = (
+    "topics",
+    "questions",
+    "question_versions",
+    "tests",
+    "test_versions",
+    "test_items",
+    "assignments",
+    "attempts",
+    "attempt_items",
+)
+
+
+def upgrade() -> None:
+    # До Alembic тома инициализировались скриптом 001_initial.sql.
+    if not context.is_offline_mode():
+        db = op.get_bind()
+        inspector = sa.inspect(db)
+        tables = set(inspector.get_table_names())
+        if tables.intersection(TABLES):
+            triggers = set(
+                db.scalars(
+                    sa.text("""
+                SELECT trigger_name FROM information_schema.triggers
+                WHERE trigger_schema = current_schema()
+            """)
+                )
+            )
+            required = {"immutable_revision", "edit_items", "publish_version", "assign_version"}
+            if (
+                not tables.issuperset(TABLES)
+                or not triggers.issuperset(required)
+                or "presented_questions" not in inspector.get_view_names()
+            ):
+                raise RuntimeError("Существующая схема не соответствует 001_initial.sql")
+            return
+
+    op.execute("""
 CREATE TABLE topics (
     id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
     name text NOT NULL UNIQUE
@@ -204,5 +247,15 @@ END;
 $$;
 CREATE TRIGGER assign_version BEFORE INSERT OR UPDATE OF test_version_id ON assignments
     FOR EACH ROW EXECUTE FUNCTION require_published_assignment();
+""")
 
-COMMIT;
+
+def downgrade() -> None:
+    op.execute("DROP VIEW presented_questions")
+    for table in reversed(TABLES):
+        op.drop_table(table)
+    op.execute("DROP FUNCTION require_published_assignment()")
+    op.execute("DROP FUNCTION check_publication()")
+    op.execute("DROP FUNCTION valid_cat_key(text, jsonb, jsonb)")
+    op.execute("DROP FUNCTION edit_test_items()")
+    op.execute("DROP FUNCTION freeze_revision()")
