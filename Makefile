@@ -7,7 +7,7 @@ down:
 	docker compose down
 
 test:
-	pytest services/*/tests apps/*/tests
+	python -m pytest
 
 lint:
 	ruff check apps services libs

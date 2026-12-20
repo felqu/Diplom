@@ -73,9 +73,22 @@ services:
         condition: service_started
 
   knowledge-ai-service:
-    build: ./services/knowledge-ai-service
+    build:
+      context: ./services/knowledge-ai-service
+      additional_contexts:
+        llm_client: ./libs/llm-client
     environment:
       DATABASE_URL: postgresql://knowledge:${KNOWLEDGE_PASSWORD:-knowledge_dev}@knowledge-db/knowledge_ai
+      LLM_ROUTES: ${KNOWLEDGE_LLM_ROUTES:-}
+      LLM_TIMEOUT: ${KNOWLEDGE_LLM_TIMEOUT:-60}
+      LOCAL_LLM_BASE_URL: ${LOCAL_LLM_BASE_URL:-http://host.docker.internal:11434}
+      LOCAL_LLM_API_KEY: ${LOCAL_LLM_API_KEY:-}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_API_KEY: ${OLLAMA_API_KEY:-}
+      ZAI_API_KEY: ${ZAI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     depends_on:
       knowledge-db:
         condition: service_healthy
