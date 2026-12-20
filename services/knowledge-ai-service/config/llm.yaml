@@ -1,0 +1,7 @@
+tasks:
+  draft:
+    provider: local
+    model: "qwen3:8b"
+  review:
+    provider: zai
+    model: "glm-4.5"

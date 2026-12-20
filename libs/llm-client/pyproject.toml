@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diplom-llm-client"
+version = "0.1.0"
+description = "Клиент Z.ai, OpenAI и локальных языковых моделей."
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27,<1",
+    "openai>=2,<3",
+    "python-dotenv>=1,<2",
+    "PyYAML>=6,<7",
+    "zai-sdk>=0.2.3,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
