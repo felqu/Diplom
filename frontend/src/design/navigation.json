@@ -1,0 +1,41 @@
+{
+  "2": {
+    "title": "Специалист",
+    "initials": "АК",
+    "user": "Анна Корнеева",
+    "links": [
+      { "title": "Обзор", "to": "16", "icon": "LayoutDashboard" },
+      { "title": "База знаний", "to": "17", "icon": "BookOpen" },
+      { "title": "Генерация с ИИ", "to": "21", "icon": "FilePenLine" },
+      null,
+      { "title": "Банк вопросов", "to": "25", "icon": "Layers" },
+      { "title": "Тесты", "to": "31", "icon": "ClipboardList" },
+      { "title": "Назначения", "to": "38", "icon": "CalendarDays" },
+      null,
+      { "title": "Результаты", "to": "41", "icon": "ChartNoAxesColumn" },
+      { "title": "Отчёты", "to": "45", "icon": "FileChartColumn" }
+    ]
+  },
+  "1": {
+    "title": "Администратор",
+    "initials": "ИП",
+    "user": "Илья Петров",
+    "links": [
+      { "title": "Обзор", "to": "8", "icon": "LayoutDashboard" },
+      { "title": "Пользователи", "to": "9", "icon": "Users" },
+      { "title": "Группы", "to": "12", "icon": "FolderOpen" },
+      { "title": "Роли и права", "to": "14", "icon": "ShieldCheck" }
+    ]
+  },
+  "3": {
+    "title": "Сотрудник",
+    "initials": "ОС",
+    "user": "Олег Смирнов",
+    "links": [
+      { "title": "Обзор", "to": "46", "icon": "LayoutDashboard" },
+      { "title": "Мои тесты", "to": "47", "icon": "ClipboardList" },
+      { "title": "Мои результаты", "to": "51", "icon": "ChartNoAxesColumn" },
+      { "title": "Рекомендации", "to": "53", "icon": "BookOpen" }
+    ]
+  }
+}

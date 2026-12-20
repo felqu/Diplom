@@ -1,0 +1,61 @@
+{
+  "width": 552,
+  "height": 512,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 26, "y": 26, "color": "#191A1B", "text": "Фильтры", "size": 21, "weight": 600 },
+    { "x": 506, "y": 28, "width": 18, "height": 18, "color": "#616368", "icon": "X", "action": "close" },
+    { "x": 24, "y": 78, "width": 504, "height": 1, "color": "#E1E2E4" },
+    { "x": 26, "y": 106, "color": "#191A1B", "text": "Статус", "size": 14, "weight": 500 },
+    {
+      "x": 28,
+      "y": 136,
+      "width": 496,
+      "height": 48,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "action": "status",
+      "label": "Поле · Статус",
+      "items": [
+        { "x": 16, "y": 14, "width": 440, "color": "#191A1B", "text": "Все статусы", "size": 15 },
+        { "x": 464, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+      ]
+    },
+    { "x": 26, "y": 208, "color": "#191A1B", "text": "Группа", "size": 14, "weight": 500 },
+    {
+      "x": 28,
+      "y": 236,
+      "width": 496,
+      "height": 48,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "action": "groups",
+      "label": "Поле · Группа",
+      "items": [
+        { "x": 16, "y": 14, "width": 440, "color": "#191A1B", "text": "Поддержка · линия 1", "size": 15 },
+        { "x": 464, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+      ]
+    },
+    { "x": 26, "y": 308, "color": "#191A1B", "text": "Период", "size": 14, "weight": 500 },
+    {
+      "x": 28,
+      "y": 336,
+      "width": 496,
+      "height": 48,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "action": "calendar",
+      "label": "Поле · Период",
+      "items": [
+        { "x": 16, "y": 14, "width": 440, "color": "#191A1B", "text": "1–16 декабря 2026", "size": 15 },
+        { "x": 464, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "Calendar" }
+      ]
+    },
+    { "x": 24, "y": 440, "width": 152, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "resetFilters", "button": true, "text": "Сбросить", "ink": "#191A1B" },
+    { "x": 260, "y": 440, "width": 264, "height": 44, "radius": 8, "color": "#202123", "action": "filtered", "button": true, "text": "Применить", "ink": "#FFFFFF" }
+  ]
+}

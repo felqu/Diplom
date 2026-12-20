@@ -1,0 +1,366 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Генерация вопросов", "size": 32, "weight": 500 },
+    { "x": 892, "y": 4, "width": 220, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "22", "button": true, "text": "История генераций", "ink": "#191A1B" },
+    {
+      "x": 0,
+      "y": 80,
+      "width": 428,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры генерации",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры генерации", "size": 18, "weight": 600 },
+        { "x": 24, "y": 82, "color": "#191A1B", "text": "Документ", "size": 15, "weight": 500, "action": "source:0" },
+        { "x": 24, "y": 114, "width": 92, "height": 3, "radius": 2, "color": "#191A1B" },
+        { "x": 165, "y": 82, "color": "#616368", "text": "Текст", "size": 15, "weight": 500, "action": "source:1" },
+        { "x": 274, "y": 82, "color": "#616368", "text": "Тема", "size": 15, "weight": 500, "action": "source:2" },
+        { "x": 24, "y": 117, "width": 380, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 144, "color": "#191A1B", "text": "Документ", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 170,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Документ",
+          "field": {
+            "key": "genSource",
+            "placeholder": "Источник",
+            "choices": [
+              "Регламент возвратов · v3",
+              "Общение с клиентами · v4",
+              "Инструкция оператора · v5",
+              "Правила доставки · v6",
+              "Стандарты сервиса · v7",
+              "Каталог продуктов · v8",
+              "Программа лояльности · v9"
+            ],
+            "caption": "Документ",
+            "value": "Регламент возвратов · v3"
+          }
+        },
+        { "x": 24, "y": 236, "color": "#191A1B", "text": "Тема", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 262,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Тема",
+          "field": {
+            "key": "genTopic",
+            "placeholder": "Выберите тему",
+            "choices": [
+              "Возврат товаров",
+              "Работа с обращениями",
+              "Правила доставки",
+              "Общение с клиентом",
+              "Программа лояльности"
+            ],
+            "caption": "Тема",
+            "value": "Возврат товаров"
+          }
+        },
+        { "x": 24, "y": 328, "color": "#191A1B", "text": "Тип ответа", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 354,
+          "width": 380,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Тип ответа",
+          "field": {
+            "key": "genKind",
+            "placeholder": "Выберите тип",
+            "choices": [
+              "Один вариант",
+              "Несколько вариантов",
+              "Открытый ответ"
+            ],
+            "caption": "Тип ответа",
+            "value": "Один вариант"
+          }
+        },
+        { "x": 24, "y": 420, "color": "#191A1B", "text": "Сложность", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 446,
+          "width": 208,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Сложность",
+          "field": {
+            "key": "genLevel",
+            "placeholder": "Уровень",
+            "choices": [
+              "Низкая",
+              "Средняя",
+              "Высокая"
+            ],
+            "caption": "Сложность",
+            "value": "Средняя"
+          }
+        },
+        { "x": 248, "y": 420, "color": "#191A1B", "text": "Вопросов", "size": 14, "weight": 500 },
+        {
+          "x": 248,
+          "y": 446,
+          "width": 156,
+          "height": 42,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Вопросов",
+          "field": {
+            "key": "genN",
+            "placeholder": "От 1 до 12",
+            "choices": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ],
+            "caption": "Вопросов",
+            "value": "4"
+          }
+        },
+        { "x": 24, "y": 512, "color": "#191A1B", "text": "Инструкции для ИИ", "size": 14, "weight": 500 },
+        {
+          "x": 24,
+          "y": 538,
+          "width": 380,
+          "height": 84,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "label": "Инструкции для ИИ",
+          "field": { "key": "genInstructions", "placeholder": "Например, используйте ситуации из работы с клиентами", "caption": "Инструкции для ИИ", "area": true }
+        },
+        { "x": 24, "y": 674, "width": 380, "height": 48, "radius": 8, "color": "#202123", "action": "generate", "button": true, "text": "Создать вопросы", "ink": "#FFFFFF" }
+      ]
+    },
+    {
+      "x": 448,
+      "y": 80,
+      "width": 664,
+      "height": 748,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Вопрос 1 из 4",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Вопрос 1 из 4", "size": 18, "weight": 600 },
+        { "x": 540, "y": 14, "width": 40, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "draftPrev", "button": true, "text": "‹", "ink": "#191A1B" },
+        { "x": 592, "y": 14, "width": 40, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "draftNext", "button": true, "text": "›", "ink": "#191A1B" },
+        {
+          "x": 24,
+          "y": 68,
+          "width": 616,
+          "height": 608,
+          "label": "Параметры вопроса",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "Формулировка", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 26,
+              "width": 616,
+              "height": 58,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Формулировка",
+              "field": { "key": "generated.0.text", "placeholder": "Введите вопрос", "caption": "Формулировка", "area": true, "value": "В какой срок клиент может вернуть товар по регламенту магазина?" }
+            },
+            { "x": 0, "y": 98, "color": "#191A1B", "text": "Тема", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 124,
+              "width": 300,
+              "height": 42,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Тема",
+              "field": {
+                "key": "generated.0.topic",
+                "placeholder": "Выберите тему",
+                "choices": [
+                  "Возврат товаров",
+                  "Работа с обращениями",
+                  "Правила доставки",
+                  "Общение с клиентом",
+                  "Программа лояльности"
+                ],
+                "caption": "Тема",
+                "value": "Возврат товаров"
+              }
+            },
+            { "x": 316, "y": 98, "color": "#191A1B", "text": "Тип ответа", "size": 14, "weight": 500 },
+            {
+              "x": 316,
+              "y": 124,
+              "width": 300,
+              "height": 42,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Тип ответа",
+              "field": {
+                "key": "generated.0.kind",
+                "placeholder": "Выберите тип",
+                "choices": [
+                  "Один вариант",
+                  "Несколько вариантов",
+                  "Открытый ответ"
+                ],
+                "caption": "Тип ответа",
+                "value": "Один вариант"
+              }
+            },
+            { "x": 0, "y": 184, "color": "#191A1B", "text": "Варианты ответа", "size": 14, "weight": 500 },
+            { "x": 350, "y": 185, "width": 266, "color": "#616368", "text": "Отметьте правильный ответ", "size": 13, "align": "right" },
+            { "x": 0, "y": 224, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "action": "key:generated.0:0", "label": "key:generated.0:0" },
+            {
+              "x": 30,
+              "y": 214,
+              "width": 270,
+              "height": 40,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Вариант 1",
+              "field": { "key": "generated.0.opts.0", "placeholder": "Вариант 1", "caption": "Вариант 1", "value": "В течение 7 дней" }
+            },
+            {
+              "x": 316,
+              "y": 224,
+              "width": 20,
+              "height": 20,
+              "radius": 10,
+              "color": "#202123",
+              "action": "key:generated.0:1",
+              "label": "key:generated.0:1",
+              "items": [
+                { "x": 6, "y": 6, "width": 8, "height": 8, "radius": 4, "color": "#FFFFFF" }
+              ]
+            },
+            {
+              "x": 346,
+              "y": 214,
+              "width": 270,
+              "height": 40,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Вариант 2",
+              "field": { "key": "generated.0.opts.1", "placeholder": "Вариант 2", "caption": "Вариант 2", "value": "В течение 14 дней" }
+            },
+            { "x": 0, "y": 278, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "action": "key:generated.0:2", "label": "key:generated.0:2" },
+            {
+              "x": 30,
+              "y": 268,
+              "width": 270,
+              "height": 40,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Вариант 3",
+              "field": { "key": "generated.0.opts.2", "placeholder": "Вариант 3", "caption": "Вариант 3", "value": "В течение 30 дней" }
+            },
+            { "x": 316, "y": 278, "width": 20, "height": 20, "radius": 10, "color": "#FFFFFF", "border": "#A9ACB0", "action": "key:generated.0:3", "label": "key:generated.0:3" },
+            {
+              "x": 346,
+              "y": 268,
+              "width": 270,
+              "height": 40,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Вариант 4",
+              "field": { "key": "generated.0.opts.3", "placeholder": "Вариант 4", "caption": "Вариант 4", "value": "В день покупки" }
+            },
+            { "x": 0, "y": 346, "color": "#191A1B", "text": "+   Добавить вариант", "size": 14, "weight": 500, "action": "add:generated.0" },
+            { "x": 0, "y": 378, "color": "#191A1B", "text": "Критерии оценивания", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 404,
+              "width": 616,
+              "height": 60,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Критерии оценивания",
+              "field": { "key": "generated.0.criteria", "placeholder": "Условия правильного ответа", "caption": "Критерии оценивания", "area": true, "value": "Указан срок 14 дней с момента получения товара." }
+            },
+            { "x": 0, "y": 478, "color": "#191A1B", "text": "Различение a", "size": 14, "weight": 500 },
+            {
+              "x": 0,
+              "y": 504,
+              "width": 194.667,
+              "height": 42,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Различение a",
+              "field": { "key": "generated.0.a", "placeholder": "После пилота", "caption": "Различение a" }
+            },
+            { "x": 210.667, "y": 478, "color": "#191A1B", "text": "Трудность b", "size": 14, "weight": 500 },
+            {
+              "x": 210.667,
+              "y": 504,
+              "width": 194.667,
+              "height": 42,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Трудность b",
+              "field": { "key": "generated.0.b", "placeholder": "После пилота", "caption": "Трудность b" }
+            },
+            { "x": 421.333, "y": 478, "color": "#191A1B", "text": "Версия калибровки", "size": 14, "weight": 500 },
+            {
+              "x": 421.333,
+              "y": 504,
+              "width": 194.667,
+              "height": 42,
+              "radius": 8,
+              "color": "#FFFFFF",
+              "border": "#CFD1D4",
+              "label": "Версия калибровки",
+              "field": { "key": "generated.0.scale", "placeholder": "Нет версии", "caption": "Версия калибровки" }
+            },
+            { "x": 0, "y": 560, "width": 201.333, "color": "#616368", "text": "ID вопроса   Авто", "size": 13 },
+            { "x": 205.333, "y": 560, "width": 201.333, "color": "#616368", "text": "ID редакции   Авто", "size": 13 },
+            { "x": 410.667, "y": 560, "width": 201.333, "color": "#616368", "text": "Номер версии   1", "size": 13 }
+          ]
+        },
+        { "x": 24, "y": 664, "width": 616, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 684, "width": 112, "height": 40, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "24", "button": true, "text": "Открыть", "ink": "#191A1B" },
+        { "x": 260, "y": 684, "width": 174, "height": 40, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "approve", "button": true, "text": "В банк все (4)", "ink": "#191A1B" },
+        { "x": 448, "y": 684, "width": 192, "height": 40, "radius": 8, "color": "#202123", "action": "saveDraft", "button": true, "text": "Добавить в банк", "ink": "#FFFFFF" }
+      ]
+    }
+  ]
+}

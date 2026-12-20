@@ -1,0 +1,324 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Обзор системы", "size": 32, "weight": 500 },
+    {
+      "x": 516,
+      "y": 4,
+      "width": 280,
+      "height": 44,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все сервисы",
+      "field": {
+        "key": "auditFilter.service",
+        "placeholder": "Все сервисы",
+        "choices": [
+          "",
+          "Авторизация",
+          "База знаний",
+          "Пользователи",
+          "Тестирование"
+        ]
+      }
+    },
+    {
+      "x": 808,
+      "y": 4,
+      "width": 232,
+      "height": 44,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Последние 24 часа",
+      "field": {
+        "key": "auditFilter.range",
+        "placeholder": "Последние 24 часа",
+        "choices": [
+          "Последний час",
+          "Последние 24 часа",
+          "Последние 7 дней"
+        ],
+        "value": "Последние 24 часа"
+      }
+    },
+    {
+      "x": 1052,
+      "y": 4,
+      "width": 60,
+      "height": 44,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "action": "refreshAudit",
+      "label": "Обновить данные",
+      "items": [
+        { "x": 21, "y": 13, "width": 18, "height": 18, "color": "#191A1B", "icon": "RefreshCw" }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 98,
+      "width": 1112,
+      "height": 112,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "items": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 278,
+          "height": 112,
+          "action": "auditList:",
+          "label": "События",
+          "items": [
+            { "x": 24, "y": 18, "color": "#616368", "text": "События", "size": 14 },
+            { "x": 24, "y": 46, "color": "#191A1B", "text": "177", "size": 30, "weight": 500 },
+            { "x": 232, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 278, "y": 20, "width": 1, "height": 72, "color": "#E1E2E4" },
+        {
+          "x": 278,
+          "y": 0,
+          "width": 278,
+          "height": 112,
+          "action": "auditList:Успешно",
+          "label": "Успешно",
+          "items": [
+            { "x": 24, "y": 18, "color": "#616368", "text": "Успешно", "size": 14 },
+            { "x": 24, "y": 46, "color": "#191A1B", "text": "166", "size": 30, "weight": 500 },
+            { "x": 128, "y": 60, "color": "#616368", "text": "93,8%", "size": 14 },
+            { "x": 232, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 556, "y": 20, "width": 1, "height": 72, "color": "#E1E2E4" },
+        {
+          "x": 556,
+          "y": 0,
+          "width": 278,
+          "height": 112,
+          "action": "auditList:Ошибка",
+          "label": "Ошибки",
+          "items": [
+            { "x": 24, "y": 18, "color": "#616368", "text": "Ошибки", "size": 14 },
+            { "x": 24, "y": 46, "color": "#A92F35", "text": "11", "size": 30, "weight": 500 },
+            { "x": 128, "y": 60, "color": "#616368", "text": "6,2%", "size": 14 },
+            { "x": 232, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        },
+        { "x": 834, "y": 20, "width": 1, "height": 72, "color": "#E1E2E4" },
+        {
+          "x": 834,
+          "y": 0,
+          "width": 278,
+          "height": 112,
+          "action": "auditList:",
+          "label": "Пользователи",
+          "items": [
+            { "x": 24, "y": 18, "color": "#616368", "text": "Пользователи", "size": 14 },
+            { "x": 24, "y": 46, "color": "#191A1B", "text": "13", "size": 30, "weight": 500 },
+            { "x": 232, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ArrowUpRight" }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 228,
+      "width": 700,
+      "height": 304,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "События по времени",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "События по времени", "size": 18, "weight": 600 },
+        { "x": 460, "y": 30, "width": 9, "height": 9, "radius": 2, "color": "#407C71" },
+        { "x": 476, "y": 25, "width": 88, "color": "#616368", "text": "Успешно", "size": 13 },
+        { "x": 566, "y": 30, "width": 9, "height": 9, "radius": 2, "color": "#C25650" },
+        { "x": 582, "y": 25, "width": 88, "color": "#616368", "text": "Ошибки", "size": 13 },
+        { "x": 10, "y": 73, "width": 36, "color": "#616368", "text": "44", "size": 13, "align": "right" },
+        { "x": 58, "y": 82, "width": 620, "height": 1, "color": "#EBECEE" },
+        { "x": 10, "y": 115, "width": 36, "color": "#616368", "text": "33", "size": 13, "align": "right" },
+        { "x": 58, "y": 124, "width": 620, "height": 1, "color": "#EBECEE" },
+        { "x": 10, "y": 157, "width": 36, "color": "#616368", "text": "22", "size": 13, "align": "right" },
+        { "x": 58, "y": 166, "width": 620, "height": 1, "color": "#EBECEE" },
+        { "x": 10, "y": 199, "width": 36, "color": "#616368", "text": "11", "size": 13, "align": "right" },
+        { "x": 58, "y": 208, "width": 620, "height": 1, "color": "#EBECEE" },
+        { "x": 10, "y": 241, "width": 36, "color": "#616368", "text": "0", "size": 13, "align": "right" },
+        { "x": 58, "y": 250, "width": 620, "height": 1, "color": "#EBECEE" },
+        { "x": 75.167, "y": 246.182, "width": 24, "height": 3.818, "radius": 1.9090909090909092, "color": "#407C71", "label": "Интервал 1" },
+        { "x": 62, "y": 266, "width": 50.333, "color": "#616368", "text": "16", "size": 13, "align": "center" },
+        { "x": 125.5, "y": 246.182, "width": 24, "height": 3.818, "radius": 1.9090909090909092, "color": "#C25650", "label": "Интервал 2" },
+        { "x": 112.333, "y": 266, "width": 50.333, "color": "#616368", "text": "18", "size": 13, "align": "center" },
+        { "x": 175.833, "y": 238.545, "width": 24, "height": 11.455, "radius": 2, "color": "#407C71", "label": "Интервал 3" },
+        { "x": 162.667, "y": 266, "width": 50.333, "color": "#616368", "text": "20", "size": 13, "align": "center" },
+        { "x": 226.167, "y": 242.364, "width": 24, "height": 7.636, "radius": 2, "color": "#407C71", "label": "Интервал 4" },
+        { "x": 226.167, "y": 238.545, "width": 24, "height": 3.818, "radius": 1.9090909090909092, "color": "#C25650", "label": "Интервал 4" },
+        { "x": 213, "y": 266, "width": 50.333, "color": "#616368", "text": "22", "size": 13, "align": "center" },
+        { "x": 276.5, "y": 242.364, "width": 24, "height": 7.636, "radius": 2, "color": "#407C71", "label": "Интервал 5" },
+        { "x": 263.333, "y": 266, "width": 50.333, "color": "#616368", "text": "00", "size": 13, "align": "center" },
+        { "x": 326.833, "y": 230.909, "width": 24, "height": 19.091, "radius": 2, "color": "#407C71", "label": "Интервал 6" },
+        { "x": 313.667, "y": 266, "width": 50.333, "color": "#616368", "text": "02", "size": 13, "align": "center" },
+        { "x": 377.167, "y": 215.636, "width": 24, "height": 34.364, "radius": 2, "color": "#407C71", "label": "Интервал 7" },
+        { "x": 364, "y": 266, "width": 50.333, "color": "#616368", "text": "04", "size": 13, "align": "center" },
+        { "x": 427.5, "y": 173.636, "width": 24, "height": 76.364, "radius": 2, "color": "#407C71", "label": "Интервал 8" },
+        { "x": 414.333, "y": 266, "width": 50.333, "color": "#616368", "text": "06", "size": 13, "align": "center" },
+        { "x": 477.833, "y": 124, "width": 24, "height": 126, "radius": 2, "color": "#407C71", "label": "Интервал 9" },
+        { "x": 477.833, "y": 104.909, "width": 24, "height": 19.091, "radius": 2, "color": "#C25650", "label": "Интервал 9" },
+        { "x": 464.667, "y": 266, "width": 50.333, "color": "#616368", "text": "08", "size": 13, "align": "center" },
+        { "x": 528.167, "y": 101.091, "width": 24, "height": 148.909, "radius": 2, "color": "#407C71", "label": "Интервал 10" },
+        { "x": 528.167, "y": 89.636, "width": 24, "height": 11.455, "radius": 2, "color": "#C25650", "label": "Интервал 10" },
+        { "x": 515, "y": 266, "width": 50.333, "color": "#616368", "text": "10", "size": 13, "align": "center" },
+        { "x": 578.5, "y": 116.364, "width": 24, "height": 133.636, "radius": 2, "color": "#407C71", "label": "Интервал 11" },
+        { "x": 565.333, "y": 266, "width": 50.333, "color": "#616368", "text": "12", "size": 13, "align": "center" },
+        { "x": 628.833, "y": 185.091, "width": 24, "height": 64.909, "radius": 2, "color": "#407C71", "label": "Интервал 12" },
+        { "x": 628.833, "y": 181.273, "width": 24, "height": 3.818, "radius": 1.9090909090909092, "color": "#C25650", "label": "Интервал 12" },
+        { "x": 615.667, "y": 266, "width": 50.333, "color": "#616368", "text": "14", "size": 13, "align": "center" }
+      ]
+    },
+    {
+      "x": 718,
+      "y": 228,
+      "width": 394,
+      "height": 304,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "События по сервисам",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "События по сервисам", "size": 18, "weight": 600 },
+        {
+          "x": 24,
+          "y": 76,
+          "width": 346,
+          "height": 44,
+          "action": "service:3",
+          "label": "Тестирование",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "Тестирование", "size": 14, "weight": 500 },
+            { "x": 274, "y": 0, "width": 72, "color": "#616368", "text": "64", "size": 14, "weight": 500, "align": "right" },
+            { "x": 0, "y": 30, "width": 346, "height": 4, "radius": 2, "color": "#EBECEE" },
+            { "x": 0, "y": 30, "width": 125.107, "height": 4, "radius": 2, "color": "#557D78" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 131,
+          "width": 346,
+          "height": 44,
+          "action": "service:0",
+          "label": "Авторизация",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "Авторизация", "size": 14, "weight": 500 },
+            { "x": 274, "y": 0, "width": 72, "color": "#616368", "text": "50", "size": 14, "weight": 500, "align": "right" },
+            { "x": 0, "y": 30, "width": 346, "height": 4, "radius": 2, "color": "#EBECEE" },
+            { "x": 0, "y": 30, "width": 97.74, "height": 4, "radius": 2, "color": "#557D78" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 186,
+          "width": 346,
+          "height": 44,
+          "action": "service:1",
+          "label": "База знаний",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "База знаний", "size": 14, "weight": 500 },
+            { "x": 274, "y": 0, "width": 72, "color": "#616368", "text": "36", "size": 14, "weight": 500, "align": "right" },
+            { "x": 0, "y": 30, "width": 346, "height": 4, "radius": 2, "color": "#EBECEE" },
+            { "x": 0, "y": 30, "width": 70.373, "height": 4, "radius": 2, "color": "#557D78" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 241,
+          "width": 346,
+          "height": 44,
+          "action": "service:2",
+          "label": "Пользователи",
+          "items": [
+            { "x": 0, "y": 0, "color": "#191A1B", "text": "Пользователи", "size": 14, "weight": 500 },
+            { "x": 274, "y": 0, "width": 72, "color": "#616368", "text": "27", "size": 14, "weight": 500, "align": "right" },
+            { "x": 0, "y": 30, "width": 346, "height": 4, "radius": 2, "color": "#EBECEE" },
+            { "x": 0, "y": 30, "width": 52.78, "height": 4, "radius": 2, "color": "#557D78" }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 550,
+      "width": 1112,
+      "height": 278,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Последние события",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Последние события", "size": 18, "weight": 600 },
+        { "x": 932, "y": 24, "width": 120, "color": "#191A1B", "text": "Все события", "size": 14, "weight": 500, "align": "right", "action": "auditList:" },
+        { "x": 1068, "y": 24, "width": 18, "height": 18, "color": "#191A1B", "icon": "ChevronRight", "action": "auditList:" },
+        {
+          "x": 20,
+          "y": 70,
+          "width": 1072,
+          "height": 62,
+          "action": "auditDetail:0",
+          "label": "Публикация теста",
+          "items": [
+            { "x": 6, "y": 27, "width": 9, "height": 9, "radius": 5, "color": "#407C71" },
+            { "x": 34, "y": 20, "color": "#616368", "text": "16.12  15:57", "size": 14 },
+            { "x": 176, "y": 20, "color": "#191A1B", "text": "Публикация теста", "size": 15, "weight": 500 },
+            { "x": 488, "y": 20, "color": "#191A1B", "text": "Анна Корнеева", "size": 14 },
+            { "x": 714, "y": 20, "color": "#616368", "text": "Тестирование", "size": 14 },
+            { "x": 928, "y": 20, "color": "#407C71", "text": "Успешно", "size": 14, "weight": 500 },
+            { "x": 1050, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" },
+            { "x": 4, "y": 62, "width": 1064, "height": 1, "color": "#E1E2E4" }
+          ]
+        },
+        {
+          "x": 20,
+          "y": 134,
+          "width": 1072,
+          "height": 62,
+          "action": "auditDetail:1",
+          "label": "Вход в систему",
+          "items": [
+            { "x": 6, "y": 27, "width": 9, "height": 9, "radius": 5, "color": "#A92F35" },
+            { "x": 34, "y": 20, "color": "#616368", "text": "16.12  15:51", "size": 14 },
+            { "x": 176, "y": 20, "color": "#191A1B", "text": "Вход в систему", "size": 15, "weight": 500 },
+            { "x": 488, "y": 20, "color": "#191A1B", "text": "Алина Власова", "size": 14 },
+            { "x": 714, "y": 20, "color": "#616368", "text": "Авторизация", "size": 14 },
+            { "x": 928, "y": 20, "color": "#A92F35", "text": "Ошибка", "size": 14, "weight": 500 },
+            { "x": 1050, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" },
+            { "x": 4, "y": 62, "width": 1064, "height": 1, "color": "#E1E2E4" }
+          ]
+        },
+        {
+          "x": 20,
+          "y": 198,
+          "width": 1072,
+          "height": 62,
+          "action": "auditDetail:2",
+          "label": "Завершение теста",
+          "items": [
+            { "x": 6, "y": 27, "width": 9, "height": 9, "radius": 5, "color": "#407C71" },
+            { "x": 34, "y": 20, "color": "#616368", "text": "16.12  15:44", "size": 14 },
+            { "x": 176, "y": 20, "color": "#191A1B", "text": "Завершение теста", "size": 15, "weight": 500 },
+            { "x": 488, "y": 20, "color": "#191A1B", "text": "Олег Смирнов", "size": 14 },
+            { "x": 714, "y": 20, "color": "#616368", "text": "Тестирование", "size": 14 },
+            { "x": 928, "y": 20, "color": "#407C71", "text": "Успешно", "size": 14, "weight": 500 },
+            { "x": 1050, "y": 21, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        }
+      ]
+    }
+  ]
+}

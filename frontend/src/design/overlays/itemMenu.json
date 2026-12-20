@@ -1,0 +1,36 @@
+{
+  "width": 336,
+  "height": 148,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 20, "y": 16, "color": "#616368", "text": "Состав теста", "size": 14, "weight": 500 },
+    { "x": 16, "y": 48, "width": 304, "height": 1, "color": "#E1E2E4" },
+    {
+      "x": 8,
+      "y": 56,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "27",
+      "label": "Открыть вопрос",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Eye" },
+        { "x": 44, "y": 10, "color": "#191A1B", "text": "Открыть вопрос", "size": 15 }
+      ]
+    },
+    {
+      "x": 8,
+      "y": 96,
+      "width": 320,
+      "height": 40,
+      "radius": 8,
+      "action": "removeItem",
+      "label": "Убрать из теста",
+      "items": [
+        { "x": 12, "y": 12, "width": 18, "height": 18, "color": "#A92F35", "icon": "X" },
+        { "x": 44, "y": 10, "color": "#A92F35", "text": "Убрать из теста", "size": 15 }
+      ]
+    }
+  ]
+}

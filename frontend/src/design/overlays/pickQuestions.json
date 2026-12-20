@@ -1,0 +1,574 @@
+{
+  "width": 1256,
+  "height": 864,
+  "color": "#FFFFFF",
+  "radius": 16,
+  "items": [
+    { "x": 32, "y": 26, "color": "#191A1B", "text": "Банк вопросов", "size": 25, "weight": 600 },
+    { "x": 1206, "y": 34, "width": 18, "height": 18, "color": "#191A1B", "icon": "X", "action": "close" },
+    { "x": 936, "y": 34, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "filterSel:pick", "label": "Только выбранные" },
+    { "x": 966, "y": 35, "color": "#191A1B", "text": "Только выбранные", "size": 14, "weight": 500, "action": "filterSel:pick" },
+    {
+      "x": 32,
+      "y": 90,
+      "width": 532,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Поиск по тексту, ответу, теме или ID",
+      "field": { "key": "pick.find", "placeholder": "Поиск по тексту, ответу, теме или ID", "search": true }
+    },
+    {
+      "x": 576,
+      "y": 90,
+      "width": 282,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все темы",
+      "field": {
+        "key": "pick.topic",
+        "placeholder": "Все темы",
+        "choices": [
+          "",
+          "Возврат товаров",
+          "Работа с обращениями",
+          "Правила доставки",
+          "Общение с клиентом",
+          "Программа лояльности"
+        ]
+      }
+    },
+    {
+      "x": 870,
+      "y": 90,
+      "width": 222,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Любой тип",
+      "field": {
+        "key": "pick.kind",
+        "placeholder": "Любой тип",
+        "choices": [
+          "",
+          "Один вариант",
+          "Несколько вариантов",
+          "Открытый ответ"
+        ]
+      }
+    },
+    { "x": 1104, "y": 90, "width": 120, "height": 40, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "reset:pick", "button": true, "text": "Сбросить", "ink": "#191A1B" },
+    {
+      "x": 32,
+      "y": 144,
+      "width": 188,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все источники",
+      "field": {
+        "key": "pick.src",
+        "placeholder": "Все источники",
+        "choices": [
+          "",
+          "Вручную",
+          "Генерация ИИ"
+        ]
+      }
+    },
+    {
+      "x": 232,
+      "y": 144,
+      "width": 214,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Калибровка",
+      "field": {
+        "key": "pick.scale",
+        "placeholder": "Калибровка",
+        "choices": [
+          "",
+          "2026.12",
+          "Без калибровки"
+        ]
+      }
+    },
+    {
+      "x": 458,
+      "y": 144,
+      "width": 160,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все версии",
+      "field": {
+        "key": "pick.ver",
+        "placeholder": "Все версии",
+        "choices": [
+          "",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "x": 630,
+      "y": 144,
+      "width": 190,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Различение a от",
+      "field": { "key": "pick.minA", "placeholder": "Различение a от" }
+    },
+    {
+      "x": 832,
+      "y": 144,
+      "width": 190,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Сложность b от",
+      "field": { "key": "pick.minB", "placeholder": "Сложность b от" }
+    },
+    {
+      "x": 1034,
+      "y": 144,
+      "width": 190,
+      "height": 40,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Сложность b до",
+      "field": { "key": "pick.maxB", "placeholder": "Сложность b до" }
+    },
+    {
+      "x": 32,
+      "y": 206,
+      "width": 704,
+      "height": 490,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Вопросы",
+      "items": [
+        { "x": 1, "y": 1, "width": 702, "height": 41, "radius": 11, "color": "#F4F4F5" },
+        { "x": 1, "y": 30, "width": 702, "height": 12, "color": "#F4F4F5" },
+        { "x": 56, "y": 12, "color": "#616368", "text": "Вопрос и тема", "size": 13, "weight": 500 },
+        { "x": 458, "y": 12, "color": "#616368", "text": "Тип", "size": 13, "weight": 500 },
+        { "x": 603, "y": 12, "color": "#616368", "text": "a", "size": 13, "weight": 500 },
+        { "x": 652, "y": 12, "color": "#616368", "text": "b", "size": 13, "weight": 500 },
+        { "x": 0, "y": 42, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 1, "y": 0, "width": 700, "height": 63, "color": "#F1F2F3" },
+            { "x": 0, "y": 0, "width": 3, "height": 63, "radius": 1, "color": "#202123" },
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:0",
+              "label": "pickQ:0",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:0",
+              "label": "Q-1248",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "В какой срок клиент может вернуть това…", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1248  ·  v3  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,24", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,42", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 106, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 107,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:1",
+              "label": "pickQ:1",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:1",
+              "label": "Q-1247",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Что нужно уточнить при оформлении возв…", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1247  ·  v2  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Несколько", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,16", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "0,23", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 170, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 171,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:2",
+              "label": "pickQ:2",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:2",
+              "label": "Q-1246",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Как подтвердить заказ перед отправкой?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1246  ·  v1  ·  Правила доставки", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Открытый", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,32", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "0,56", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 234, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 235,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:3",
+              "label": "pickQ:3",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:3",
+              "label": "Q-1245",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Где зафиксировать причину обращения?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1245  ·  v2  ·  Работа с обращениями", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "0,94", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,17", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 298, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 299,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:4",
+              "label": "pickQ:4",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:4",
+              "label": "Q-1244",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Что проверить при смене адреса доставк…", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1244  ·  v1  ·  Правила доставки", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Несколько", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,08", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "0,41", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 362, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 363,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            {
+              "x": 18,
+              "y": 21,
+              "width": 20,
+              "height": 20,
+              "radius": 5,
+              "color": "#202123",
+              "action": "pickQ:5",
+              "label": "pickQ:5",
+              "items": [
+                { "x": 1, "y": 1, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+              ]
+            },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:5",
+              "label": "Q-1243",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "С чего начать разговор с клиентом?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1243  ·  v3  ·  Общение с клиентом", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,45", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,68", "size": 14 }
+              ]
+            }
+          ]
+        },
+        { "x": 0, "y": 426, "width": 704, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 427,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:6", "label": "pickQ:6" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:6",
+              "label": "Q-1242",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Когда начисляются бонусы за заказ?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1242  ·  v1  ·  Программа лояльности", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "—", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "—", "size": 14 }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 1, "y": 0, "width": 700, "height": 63, "color": "#F1F2F3" },
+            { "x": 0, "y": 0, "width": 3, "height": 63, "radius": 1, "color": "#202123" },
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:7", "label": "pickQ:7" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:7",
+              "label": "Q-1241",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Как согласовать передачу товара при во…", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1241  ·  v1  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Открытый", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "—", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "—", "size": 14 }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 107,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:8", "label": "pickQ:8" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:8",
+              "label": "Q-1240",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "В какой срок можно оформить возврат за…", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1240  ·  v1  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,28", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,22", "size": 14 }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 171,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:9", "label": "pickQ:9" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:9",
+              "label": "Q-1239",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Когда истекает срок возврата покупки?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1239  ·  v2  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,11", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,27", "size": 14 }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 235,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:10", "label": "pickQ:10" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:10",
+              "label": "Q-1238",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Какой номер нужен для возврата товара?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1238  ·  v1  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,22", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "0,11", "size": 14 }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 299,
+          "width": 702,
+          "height": 62,
+          "row": true,
+          "items": [
+            { "x": 18, "y": 21, "width": 20, "height": 20, "radius": 5, "color": "#FFFFFF", "border": "#A9ACB0", "action": "pickQ:11", "label": "pickQ:11" },
+            {
+              "x": 50,
+              "y": 0,
+              "width": 651,
+              "height": 62,
+              "action": "selectQ:11",
+              "label": "Q-1237",
+              "items": [
+                { "x": 6, "y": 5, "width": 390, "color": "#191A1B", "text": "Что проверяют перед приёмом товара?", "size": 14, "weight": 500 },
+                { "x": 6, "y": 40, "width": 400, "color": "#616368", "text": "Q-1237  ·  v1  ·  Возврат товаров", "size": 13 },
+                { "x": 408, "y": 22, "color": "#323336", "text": "Один вариант", "size": 14 },
+                { "x": 553, "y": 22, "color": "#323336", "text": "1,34", "size": 14 },
+                { "x": 602, "y": 22, "color": "#323336", "text": "−0,25", "size": 14 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 32,
+      "y": 721,
+      "width": 604,
+      "color": "#616368",
+      "text": "{count}",
+      "size": 14
+    },
+    { "x": 652, "y": 712, "width": 36, "height": 36, "radius": 8, "color": "#EBECEE", "action": "prevPage", "button": true, "text": "‹", "ink": "#616368" },
+    { "x": 696, "y": 712, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "nextPage", "button": true, "text": "›", "ink": "#191A1B" },
+    { "x": 754, "y": 206, "width": 470, "height": 554, "radius": 12, "color": "#FFFFFF", "border": "#E1E2E4", "component": "question" },
+    { "x": 0, "y": 784, "width": 1256, "height": 1, "color": "#E1E2E4" },
+    { "x": 32, "y": 815, "color": "#191A1B", "text": "Выбрано вопросов    6", "size": 16, "weight": 500 },
+    { "x": 258, "y": 804, "width": 180, "height": 40, "radius": 8, "action": "clearQuestions", "button": true, "text": "Очистить выбор", "ink": "#202123" },
+    { "x": 836, "y": 802, "width": 138, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "close", "button": true, "text": "Отмена", "ink": "#191A1B" },
+    { "x": 990, "y": 802, "width": 234, "height": 44, "radius": 8, "color": "#202123", "action": "useQuestions", "button": true, "text": "Добавить в тест", "ink": "#FFFFFF" }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 6, "color": "#191A1B", "text": "Формирование отчёта", "size": 32, "weight": 500 },
+    {
+      "x": 4,
+      "y": 112,
+      "width": 704,
+      "height": 712,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры отчёта",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры отчёта", "size": 18, "weight": 600 },
+        { "x": 28, "y": 80, "color": "#191A1B", "text": "Вид отчёта", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 108,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "reportKind",
+          "label": "Поле · Вид отчёта",
+          "items": [
+            { "x": 16, "y": 14, "width": 256, "color": "#191A1B", "text": "Групповой", "size": 15 },
+            { "x": 278, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+          ]
+        },
+        { "x": 360, "y": 80, "color": "#191A1B", "text": "Формат", "size": 14, "weight": 500 },
+        {
+          "x": 360,
+          "y": 108,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "export",
+          "label": "Поле · Формат",
+          "items": [
+            { "x": 16, "y": 14, "width": 256, "color": "#191A1B", "text": "PDF", "size": 15 },
+            { "x": 278, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+          ]
+        },
+        { "x": 28, "y": 180, "color": "#191A1B", "text": "Группа", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 208,
+          "width": 644,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "groups",
+          "label": "Поле · Группа",
+          "items": [
+            { "x": 16, "y": 14, "width": 588, "color": "#191A1B", "text": "Поддержка · линия 1", "size": 15 },
+            { "x": 610, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+          ]
+        },
+        { "x": 28, "y": 280, "color": "#191A1B", "text": "Тест", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 308,
+          "width": 644,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "pickTest",
+          "label": "Поле · Тест",
+          "items": [
+            { "x": 16, "y": 14, "width": 588, "color": "#191A1B", "text": "Стандарты сервиса", "size": 15 },
+            { "x": 610, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronDown" }
+          ]
+        },
+        { "x": 28, "y": 380, "color": "#191A1B", "text": "Начало периода", "size": 14, "weight": 500 },
+        {
+          "x": 28,
+          "y": 408,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "calendar",
+          "label": "Поле · Начало периода",
+          "items": [
+            { "x": 16, "y": 14, "width": 256, "color": "#191A1B", "text": "01.12.2026", "size": 15 },
+            { "x": 278, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "Calendar" }
+          ]
+        },
+        { "x": 360, "y": 380, "color": "#191A1B", "text": "Конец периода", "size": 14, "weight": 500 },
+        {
+          "x": 360,
+          "y": 408,
+          "width": 312,
+          "height": 48,
+          "radius": 8,
+          "color": "#FFFFFF",
+          "border": "#CFD1D4",
+          "action": "calendar",
+          "label": "Поле · Конец периода",
+          "items": [
+            { "x": 16, "y": 14, "width": 256, "color": "#191A1B", "text": "16.12.2026", "size": 15 },
+            { "x": 278, "y": 16, "width": 18, "height": 18, "color": "#616368", "icon": "Calendar" }
+          ]
+        },
+        {
+          "x": 28,
+          "y": 480,
+          "width": 20,
+          "height": 20,
+          "radius": 4,
+          "color": "#202123",
+          "label": "Включить графики и детализацию",
+          "items": [
+            { "x": 2, "y": 2, "width": 18, "height": 18, "color": "#FFFFFF", "icon": "Check" }
+          ]
+        },
+        { "x": 60, "y": 480, "color": "#191A1B", "text": "Включить графики и детализацию", "size": 15, "weight": 500 },
+        { "x": 28, "y": 616, "width": 646, "height": 1, "color": "#E1E2E4" },
+        { "x": 28, "y": 640, "width": 120, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "41", "button": true, "text": "Отмена", "ink": "#191A1B" },
+        { "x": 416, "y": 640, "width": 256, "height": 44, "radius": 8, "color": "#202123", "action": "reportReady", "button": true, "text": "Сформировать отчёт", "ink": "#FFFFFF" }
+      ]
+    },
+    {
+      "x": 728,
+      "y": 112,
+      "width": 388,
+      "height": 336,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "В отчёте",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "В отчёте", "size": 18, "weight": 600 },
+        {
+          "x": 24,
+          "y": 72,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "44",
+          "label": "Охват группы",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "Users" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Охват группы", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Участники и завершения", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 152,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "43",
+          "label": "Результаты",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChartColumn" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Результаты", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Показатели по темам", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        },
+        {
+          "x": 24,
+          "y": 232,
+          "width": 336,
+          "height": 64,
+          "radius": 8,
+          "action": "42",
+          "label": "Попытки",
+          "items": [
+            { "x": 0, "y": 12, "width": 18, "height": 18, "color": "#616368", "icon": "ChartSpline" },
+            { "x": 32, "y": 8, "color": "#191A1B", "text": "Попытки", "size": 15, "weight": 500 },
+            { "x": 32, "y": 34, "color": "#616368", "text": "Индивидуальная динамика", "size": 14 },
+            { "x": 318, "y": 22, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Разбор результата", "size": 32, "weight": 500 },
+    { "x": 0, "y": 56, "color": "#616368", "text": "Стандарты сервиса   ·   Попытка 1", "size": 15 },
+    { "x": 868, "y": 4, "width": 244, "height": 44, "radius": 8, "color": "#202123", "action": "53", "button": true, "text": "Рекомендации", "ink": "#FFFFFF" },
+    { "x": 664, "y": 4, "width": 188, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "51", "button": true, "text": "К результатам", "ink": "#191A1B", "icon": "ArrowLeft" },
+    {
+      "x": 0,
+      "y": 108,
+      "width": 538,
+      "height": 210,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Сведения о попытке",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Сведения о попытке", "size": 18, "weight": 600 },
+        {
+          "x": 24,
+          "y": 72,
+          "width": 230,
+          "height": 46,
+          "label": "Начало",
+          "items": [
+            { "x": 0, "y": 0, "width": 230, "color": "#616368", "text": "Начало", "size": 13 },
+            { "x": 0, "y": 23, "width": 230, "color": "#191A1B", "text": "16.12.2026  09:12:00", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 254,
+          "y": 69,
+          "width": 240,
+          "height": 46,
+          "label": "Окончание",
+          "items": [
+            { "x": 0, "y": 0, "width": 240, "color": "#616368", "text": "Окончание", "size": 13 },
+            { "x": 0, "y": 23, "width": 240, "color": "#191A1B", "text": "16.12.2026  09:24:48", "size": 15, "weight": 500 }
+          ]
+        },
+        { "x": 27, "y": 144, "color": "#323336", "text": "Попытка № 1", "size": 14, "weight": 500 }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 338,
+      "width": 538,
+      "height": 316,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Результаты по темам",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Результаты по темам", "size": 18, "weight": 600 },
+        { "x": 24, "y": 78, "color": "#191A1B", "text": "Общение с клиентом", "size": 14, "weight": 500 },
+        { "x": 458, "y": 78, "width": 56, "color": "#191A1B", "text": "92%", "size": 14, "weight": 500, "align": "right" },
+        { "x": 24, "y": 110, "width": 490, "height": 4, "radius": 2, "color": "#EBECEE" },
+        { "x": 24, "y": 110, "width": 450.8, "height": 4, "radius": 2, "color": "#94969C" },
+        { "x": 24, "y": 134, "color": "#191A1B", "text": "Работа с обращениями", "size": 14, "weight": 500 },
+        { "x": 458, "y": 134, "width": 56, "color": "#191A1B", "text": "84%", "size": 14, "weight": 500, "align": "right" },
+        { "x": 24, "y": 166, "width": 490, "height": 4, "radius": 2, "color": "#EBECEE" },
+        { "x": 24, "y": 166, "width": 411.6, "height": 4, "radius": 2, "color": "#94969C" },
+        { "x": 24, "y": 190, "color": "#191A1B", "text": "Возврат товаров", "size": 14, "weight": 500 },
+        { "x": 458, "y": 190, "width": 56, "color": "#191A1B", "text": "61%", "size": 14, "weight": 500, "align": "right" },
+        { "x": 24, "y": 222, "width": 490, "height": 4, "radius": 2, "color": "#EBECEE" },
+        { "x": 24, "y": 222, "width": 298.9, "height": 4, "radius": 2, "color": "#191A1B" },
+        { "x": 24, "y": 246, "color": "#191A1B", "text": "Правила доставки", "size": 14, "weight": 500 },
+        { "x": 458, "y": 246, "width": 56, "color": "#191A1B", "text": "72%", "size": 14, "weight": 500, "align": "right" },
+        { "x": 24, "y": 278, "width": 490, "height": 4, "radius": 2, "color": "#EBECEE" },
+        { "x": 24, "y": 278, "width": 352.8, "height": 4, "radius": 2, "color": "#94969C" }
+      ]
+    },
+    {
+      "x": 556,
+      "y": 338,
+      "width": 556,
+      "height": 316,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Итоги",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Итоги", "size": 18, "weight": 600 },
+        { "x": 24, "y": 74, "width": 282, "color": "#616368", "text": "Результат", "size": 14 },
+        { "x": 320, "y": 74, "width": 210, "color": "#191A1B", "text": "Диагностика", "size": 15, "weight": 500, "align": "right" },
+        { "x": 24, "y": 107, "width": 508, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 120, "width": 282, "color": "#616368", "text": "Оценка θ", "size": 14 },
+        { "x": 320, "y": 120, "width": 210, "color": "#191A1B", "text": "0,62", "size": 15, "weight": 500, "align": "right" },
+        { "x": 24, "y": 153, "width": 508, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 166, "width": 282, "color": "#616368", "text": "Стандартная ошибка SE", "size": 14 },
+        { "x": 320, "y": 166, "width": 210, "color": "#191A1B", "text": "0,34", "size": 15, "weight": 500, "align": "right" },
+        { "x": 24, "y": 199, "width": 508, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 212, "width": 282, "color": "#616368", "text": "Длительность", "size": 14 },
+        { "x": 320, "y": 212, "width": 210, "color": "#191A1B", "text": "12 мин 48 с", "size": 15, "weight": 500, "align": "right" },
+        { "x": 24, "y": 245, "width": 508, "height": 1, "color": "#E1E2E4" },
+        { "x": 24, "y": 258, "width": 282, "color": "#616368", "text": "Верные ответы", "size": 14 },
+        { "x": 320, "y": 258, "width": 210, "color": "#191A1B", "text": "10 из 13", "size": 15, "weight": 500, "align": "right" }
+      ]
+    },
+    {
+      "x": 565,
+      "y": 108,
+      "width": 530,
+      "height": 198,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Как читать результат",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Как читать результат", "size": 18, "weight": 600 },
+        { "x": 24, "y": 60, "width": 482, "color": "#616368", "text": "Оценка учитывает трудность заданий. Чем меньше стандартная ошибка, тем точнее результат.", "size": 15 },
+        { "x": 24, "y": 114, "width": 442, "color": "#191A1B", "text": "Повторите правила возврата товара. В этой теме было больше всего ошибок.", "size": 15, "weight": 500 }
+      ]
+    }
+  ]
+}

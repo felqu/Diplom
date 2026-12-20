@@ -1,0 +1,291 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Назначения", "size": 32, "weight": 500 },
+    { "x": 868, "y": 4, "width": 244, "height": 44, "radius": 8, "color": "#202123", "action": "39", "button": true, "text": "Назначить тест", "ink": "#FFFFFF", "icon": "Plus" },
+    { "x": 710, "y": 4, "width": 142, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "export", "button": true, "text": "Экспорт", "ink": "#191A1B", "icon": "Download" },
+    {
+      "x": 0,
+      "y": 80,
+      "width": 478,
+      "height": 42,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Поиск по номеру, сотруднику или тесту",
+      "field": { "key": "assignFilter.find", "placeholder": "Поиск по номеру, сотруднику или тесту", "search": true }
+    },
+    {
+      "x": 490,
+      "y": 80,
+      "width": 260,
+      "height": 42,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все группы",
+      "field": {
+        "key": "assignFilter.group",
+        "placeholder": "Все группы",
+        "choices": [
+          "",
+          "Поддержка · линия 1",
+          "Поддержка · линия 2",
+          "Продажи",
+          "Логистика",
+          "Контроль качества",
+          "Стажёры",
+          "Личное назначение"
+        ]
+      }
+    },
+    {
+      "x": 762,
+      "y": 80,
+      "width": 210,
+      "height": 42,
+      "radius": 8,
+      "color": "#FFFFFF",
+      "border": "#CFD1D4",
+      "label": "Все статусы",
+      "field": {
+        "key": "assignFilter.status",
+        "placeholder": "Все статусы",
+        "choices": [
+          "",
+          "Не начато",
+          "В процессе",
+          "Завершено",
+          "Провалено"
+        ]
+      }
+    },
+    { "x": 984, "y": 80, "width": 128, "height": 42, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "reset:assignFilter", "button": true, "text": "Сбросить", "ink": "#191A1B" },
+    {
+      "x": 0,
+      "y": 148,
+      "width": 1112,
+      "height": 602,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Персональные назначения",
+      "items": [
+        { "x": 1, "y": 1, "width": 1110, "height": 41, "radius": 11, "color": "#F4F4F5" },
+        { "x": 1, "y": 30, "width": 1110, "height": 12, "color": "#F4F4F5" },
+        { "x": 20, "y": 12, "color": "#616368", "text": "№", "size": 13, "weight": 500 },
+        { "x": 94, "y": 12, "color": "#616368", "text": "Тест и версия", "size": 13, "weight": 500 },
+        { "x": 318, "y": 12, "color": "#616368", "text": "Участник и группа", "size": 13, "weight": 500 },
+        { "x": 520, "y": 12, "color": "#616368", "text": "Доступ с", "size": 13, "weight": 500 },
+        { "x": 644, "y": 12, "color": "#616368", "text": "Сдать до", "size": 13, "weight": 500 },
+        { "x": 764, "y": 12, "color": "#616368", "text": "Попытки", "size": 13, "weight": 500 },
+        { "x": 854, "y": 12, "color": "#616368", "text": "Время", "size": 13, "weight": 500 },
+        { "x": 928, "y": 12, "color": "#616368", "text": "Статус", "size": 13, "weight": 500 },
+        { "x": 0, "y": 42, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1042", "size": 14, "weight": 500, "action": "assignment:0" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Стандарты сервиса", "size": 14, "weight": 500, "action": "assignment:0" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v3  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Олег Смирнов", "size": 14, "weight": 500, "action": "assignment:0" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Поддержка · линия 1", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "16.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "22.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#8B8F95" },
+            { "x": 944, "y": 29, "color": "#191A1B", "text": "Не начато", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:0" }
+          ]
+        },
+        { "x": 0, "y": 122, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 123,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1041", "size": 14, "weight": 500, "action": "assignment:1" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Адаптация новичков", "size": 14, "weight": 500, "action": "assignment:1" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v4  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Алина Власова", "size": 14, "weight": 500, "action": "assignment:1" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Поддержка · линия 1", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "16.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "21.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "—", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#94601D" },
+            { "x": 944, "y": 29, "color": "#94601D", "text": "В процессе", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:1" }
+          ]
+        },
+        { "x": 0, "y": 202, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 203,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1040", "size": 14, "weight": 500, "action": "assignment:2" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Правила доставки", "size": 14, "weight": 500, "action": "assignment:2" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v3  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Иван Соколов", "size": 14, "weight": 500, "action": "assignment:2" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Поддержка · линия 2", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "15.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "19.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "1", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#247356" },
+            { "x": 944, "y": 29, "color": "#191A1B", "text": "Завершено", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:2" }
+          ]
+        },
+        { "x": 0, "y": 282, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 283,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1039", "size": 14, "weight": 500, "action": "assignment:3" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Программа лояльности", "size": 14, "weight": 500, "action": "assignment:3" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v2  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Вера Белова", "size": 14, "weight": 500, "action": "assignment:3" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Личное назначение", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "14.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "18.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#AA373B" },
+            { "x": 944, "y": 29, "color": "#AA373B", "text": "Провалено", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:3" }
+          ]
+        },
+        { "x": 0, "y": 362, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 363,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1038", "size": 14, "weight": 500, "action": "assignment:4" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Работа с обращениями", "size": 14, "weight": 500, "action": "assignment:4" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v3  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Павел Волков", "size": 14, "weight": 500, "action": "assignment:4" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Логистика", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "12.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "18.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#247356" },
+            { "x": 944, "y": 29, "color": "#191A1B", "text": "Завершено", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:4" }
+          ]
+        },
+        { "x": 0, "y": 442, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 443,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1037", "size": 14, "weight": 500, "action": "assignment:5" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Стандарты сервиса", "size": 14, "weight": 500, "action": "assignment:5" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v3  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Лидия Орлова", "size": 14, "weight": 500, "action": "assignment:5" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Личное назначение", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "11.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "20.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#8B8F95" },
+            { "x": 944, "y": 29, "color": "#191A1B", "text": "Не начато", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:5" }
+          ]
+        },
+        { "x": 0, "y": 522, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 523,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1036", "size": 14, "weight": 500, "action": "assignment:6" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Адаптация новичков", "size": 14, "weight": 500, "action": "assignment:6" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v4  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Марк Котов", "size": 14, "weight": 500, "action": "assignment:6" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Поддержка · линия 1", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "10.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "21.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#94601D" },
+            { "x": 944, "y": 29, "color": "#94601D", "text": "В процессе", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:6" }
+          ]
+        },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 1110,
+          "height": 78,
+          "row": true,
+          "items": [
+            { "x": 20, "y": 29, "color": "#191A1B", "text": "1035", "size": 14, "weight": 500, "action": "assignment:7" },
+            { "x": 94, "y": 17, "width": 214, "color": "#191A1B", "text": "Правила доставки", "size": 14, "weight": 500, "action": "assignment:7" },
+            { "x": 94, "y": 43, "width": 214, "color": "#616368", "text": "v3  ·  Анна Корнеева", "size": 13 },
+            { "x": 318, "y": 17, "width": 192, "color": "#191A1B", "text": "Антон Назаров", "size": 14, "weight": 500, "action": "assignment:7" },
+            { "x": 318, "y": 43, "width": 198, "color": "#616368", "text": "Продажи", "size": 13 },
+            { "x": 520, "y": 17, "color": "#191A1B", "text": "09.12.2026", "size": 14 },
+            { "x": 520, "y": 43, "width": 86, "color": "#616368", "text": "10:00", "size": 13 },
+            { "x": 644, "y": 17, "color": "#191A1B", "text": "18.12.2026", "size": 14 },
+            { "x": 644, "y": 43, "width": 86, "color": "#616368", "text": "18:00", "size": 13 },
+            { "x": 764, "y": 29, "color": "#191A1B", "text": "2", "size": 14 },
+            { "x": 854, "y": 29, "color": "#191A1B", "text": "30 мин", "size": 14 },
+            { "x": 928, "y": 35, "width": 8, "height": 8, "radius": 4, "color": "#247356" },
+            { "x": 944, "y": 29, "color": "#191A1B", "text": "Завершено", "size": 14, "weight": 500 },
+            { "x": 1070, "y": 29, "width": 18, "height": 18, "color": "#616368", "icon": "Ellipsis", "action": "assignMenu:7" }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 787,
+      "width": 1012,
+      "color": "#616368",
+      "text": "{count}",
+      "size": 14
+    },
+    { "x": 1028, "y": 778, "width": 36, "height": 36, "radius": 8, "color": "#EBECEE", "action": "prevPage", "button": true, "text": "‹", "ink": "#616368" },
+    { "x": 1072, "y": 778, "width": 36, "height": 36, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "nextPage", "button": true, "text": "›", "ink": "#191A1B" }
+  ]
+}

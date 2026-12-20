@@ -1,0 +1,229 @@
+{
+  "width": 1112,
+  "height": 864,
+  "color": "#FAFAFA",
+  "radius": 0,
+  "items": [
+    { "x": 0, "y": 5, "color": "#191A1B", "text": "Калибровка вопросов", "size": 32, "weight": 500 },
+    { "x": 668, "y": 4, "width": 200, "height": 44, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "calBack", "button": true, "text": "К банку вопросов", "ink": "#191A1B", "icon": "ArrowLeft" },
+    { "x": 884, "y": 4, "width": 228, "height": 44, "radius": 8, "color": "#202123", "action": "pilot", "button": true, "text": "Запустить пилот", "ink": "#FFFFFF" },
+    {
+      "x": 0,
+      "y": 84,
+      "width": 1112,
+      "height": 174,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Параметры расчёта",
+      "items": [
+        { "x": 24, "y": 22, "color": "#191A1B", "text": "Параметры расчёта", "size": 18, "weight": 600 },
+        { "x": 902, "y": 24, "color": "#616368", "text": "Шкала 2026.12", "size": 14 },
+        {
+          "x": 24,
+          "y": 86,
+          "width": 146,
+          "height": 46,
+          "label": "Модель",
+          "items": [
+            { "x": 0, "y": 0, "width": 146, "color": "#616368", "text": "Модель", "size": 13 },
+            { "x": 0, "y": 23, "width": 146, "color": "#191A1B", "text": "IRT 2PL", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 206,
+          "y": 86,
+          "width": 450,
+          "height": 46,
+          "label": "Метод оценки",
+          "items": [
+            { "x": 0, "y": 0, "width": 450, "color": "#616368", "text": "Метод оценки", "size": 13 },
+            { "x": 0, "y": 23, "width": 450, "color": "#191A1B", "text": "MML · маргинальное максимальное правдоподобие", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 692,
+          "y": 86,
+          "width": 130,
+          "height": 46,
+          "label": "Алгоритм",
+          "items": [
+            { "x": 0, "y": 0, "width": 130, "color": "#616368", "text": "Алгоритм", "size": 13 },
+            { "x": 0, "y": 23, "width": 130, "color": "#191A1B", "text": "EM", "size": 15, "weight": 500 }
+          ]
+        },
+        {
+          "x": 878,
+          "y": 86,
+          "width": 206,
+          "height": 46,
+          "label": "Данные",
+          "items": [
+            { "x": 0, "y": 0, "width": 206, "color": "#616368", "text": "Данные", "size": 13 },
+            { "x": 0, "y": 23, "width": 206, "color": "#191A1B", "text": "Пилотные ответы", "size": 15, "weight": 500 }
+          ]
+        }
+      ]
+    },
+    { "x": 0, "y": 292, "width": 520, "color": "#191A1B", "text": "Результаты калибровки", "size": 21, "weight": 600 },
+    { "x": 806, "y": 297, "width": 310, "color": "#616368", "text": "Последний расчёт   ·   16 декабря, 14:20", "size": 14 },
+    {
+      "x": 0,
+      "y": 344,
+      "width": 1112,
+      "height": 372,
+      "radius": 12,
+      "color": "#FFFFFF",
+      "border": "#E1E2E4",
+      "label": "Результаты MML",
+      "items": [
+        { "x": 1, "y": 1, "width": 1110, "height": 41, "radius": 11, "color": "#F4F4F5" },
+        { "x": 1, "y": 30, "width": 1110, "height": 12, "color": "#F4F4F5" },
+        { "x": 24, "y": 12, "color": "#616368", "text": "Вопрос", "size": 13, "weight": 500 },
+        { "x": 390, "y": 12, "color": "#616368", "text": "Ответы", "size": 13, "weight": 500 },
+        { "x": 504, "y": 12, "color": "#616368", "text": "Различение a", "size": 13, "weight": 500 },
+        { "x": 642, "y": 12, "color": "#616368", "text": "Трудность b", "size": 13, "weight": 500 },
+        { "x": 776, "y": 12, "color": "#616368", "text": "Версия", "size": 13, "weight": 500 },
+        { "x": 900, "y": 12, "color": "#616368", "text": "Статус", "size": 13, "weight": 500 },
+        { "x": 0, "y": 42, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 43,
+          "width": 1110,
+          "height": 64,
+          "row": true,
+          "items": [
+            { "x": 24, "y": 22, "width": 342, "color": "#191A1B", "text": "В какой срок клиент может вернуть т…", "size": 14, "weight": 500, "action": "qopen:0" },
+            { "x": 390, "y": 22, "color": "#191A1B", "text": "320", "size": 14 },
+            { "x": 504, "y": 22, "color": "#191A1B", "text": "1,24", "size": 14 },
+            { "x": 642, "y": 22, "color": "#191A1B", "text": "−0,42", "size": 14 },
+            { "x": 776, "y": 22, "color": "#191A1B", "text": "2026.12", "size": 14 },
+            {
+              "x": 900,
+              "y": 17,
+              "width": 160,
+              "height": 28,
+              "label": "Статус · Готово",
+              "items": [
+                { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+                { "x": 16, "y": 5, "width": 144, "color": "#191A1B", "text": "Готово", "size": 14, "weight": 500 }
+              ]
+            },
+            { "x": 1072, "y": 23, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "calib" }
+          ]
+        },
+        { "x": 0, "y": 108, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 109,
+          "width": 1110,
+          "height": 64,
+          "row": true,
+          "items": [
+            { "x": 24, "y": 22, "width": 342, "color": "#191A1B", "text": "Что нужно уточнить при оформлении в…", "size": 14, "weight": 500, "action": "qopen:1" },
+            { "x": 390, "y": 22, "color": "#191A1B", "text": "320", "size": 14 },
+            { "x": 504, "y": 22, "color": "#191A1B", "text": "1,16", "size": 14 },
+            { "x": 642, "y": 22, "color": "#191A1B", "text": "0,23", "size": 14 },
+            { "x": 776, "y": 22, "color": "#191A1B", "text": "2026.12", "size": 14 },
+            {
+              "x": 900,
+              "y": 17,
+              "width": 160,
+              "height": 28,
+              "label": "Статус · Готово",
+              "items": [
+                { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+                { "x": 16, "y": 5, "width": 144, "color": "#191A1B", "text": "Готово", "size": 14, "weight": 500 }
+              ]
+            },
+            { "x": 1072, "y": 23, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "calib" }
+          ]
+        },
+        { "x": 0, "y": 174, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 175,
+          "width": 1110,
+          "height": 64,
+          "row": true,
+          "items": [
+            { "x": 24, "y": 22, "width": 342, "color": "#191A1B", "text": "Как подтвердить заказ перед отправк…", "size": 14, "weight": 500, "action": "qopen:2" },
+            { "x": 390, "y": 22, "color": "#191A1B", "text": "320", "size": 14 },
+            { "x": 504, "y": 22, "color": "#191A1B", "text": "1,32", "size": 14 },
+            { "x": 642, "y": 22, "color": "#191A1B", "text": "0,56", "size": 14 },
+            { "x": 776, "y": 22, "color": "#191A1B", "text": "2026.12", "size": 14 },
+            {
+              "x": 900,
+              "y": 17,
+              "width": 160,
+              "height": 28,
+              "label": "Статус · Готово",
+              "items": [
+                { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+                { "x": 16, "y": 5, "width": 144, "color": "#191A1B", "text": "Готово", "size": 14, "weight": 500 }
+              ]
+            },
+            { "x": 1072, "y": 23, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "calib" }
+          ]
+        },
+        { "x": 0, "y": 240, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 241,
+          "width": 1110,
+          "height": 64,
+          "row": true,
+          "items": [
+            { "x": 24, "y": 22, "width": 342, "color": "#191A1B", "text": "Где зафиксировать причину обращения?", "size": 14, "weight": 500, "action": "qopen:3" },
+            { "x": 390, "y": 22, "color": "#191A1B", "text": "320", "size": 14 },
+            { "x": 504, "y": 22, "color": "#191A1B", "text": "0,94", "size": 14 },
+            { "x": 642, "y": 22, "color": "#191A1B", "text": "−0,17", "size": 14 },
+            { "x": 776, "y": 22, "color": "#191A1B", "text": "2026.12", "size": 14 },
+            {
+              "x": 900,
+              "y": 17,
+              "width": 160,
+              "height": 28,
+              "label": "Статус · Готово",
+              "items": [
+                { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#191A1B" },
+                { "x": 16, "y": 5, "width": 144, "color": "#191A1B", "text": "Готово", "size": 14, "weight": 500 }
+              ]
+            },
+            { "x": 1072, "y": 23, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "calib" }
+          ]
+        },
+        { "x": 0, "y": 306, "width": 1112, "height": 1, "color": "#E1E2E4" },
+        {
+          "x": 1,
+          "y": 307,
+          "width": 1110,
+          "height": 64,
+          "row": true,
+          "items": [
+            { "x": 24, "y": 22, "width": 342, "color": "#191A1B", "text": "Когда начисляются бонусы за заказ?", "size": 14, "weight": 500, "action": "qopen:6" },
+            { "x": 390, "y": 22, "color": "#191A1B", "text": "48", "size": 14 },
+            { "x": 504, "y": 22, "color": "#191A1B", "text": "—", "size": 14 },
+            { "x": 642, "y": 22, "color": "#191A1B", "text": "—", "size": 14 },
+            { "x": 776, "y": 22, "color": "#191A1B", "text": "—", "size": 14 },
+            {
+              "x": 900,
+              "y": 17,
+              "width": 160,
+              "height": 28,
+              "label": "Статус · Сбор ответов",
+              "items": [
+                { "x": 0, "y": 10, "width": 8, "height": 8, "radius": 4, "color": "#89521E" },
+                { "x": 16, "y": 5, "width": 144, "color": "#89521E", "text": "Сбор ответов", "size": 14, "weight": 500 }
+              ]
+            },
+            { "x": 1072, "y": 23, "width": 18, "height": 18, "color": "#616368", "icon": "ChevronRight", "action": "calib" }
+          ]
+        }
+      ]
+    },
+    { "x": 0, "y": 768, "width": 460, "color": "#616368", "text": "Применение создаст новые редакции вопросов", "size": 14 },
+    { "x": 620, "y": 754, "width": 214, "height": 46, "radius": 8, "color": "#FFFFFF", "border": "#CFD1D4", "action": "calculate", "button": true, "text": "Рассчитать MML", "ink": "#191A1B" },
+    { "x": 850, "y": 754, "width": 262, "height": 46, "radius": 8, "color": "#202123", "action": "applyCal", "button": true, "text": "Применить параметры", "ink": "#FFFFFF" }
+  ]
+}

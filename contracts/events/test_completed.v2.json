@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TestCompleted v2",
+  "type": "object",
+  "required": [
+    "event_id",
+    "occurred_at",
+    "attempt_id",
+    "employee_id",
+    "test_id",
+    "passed",
+    "test_version_id",
+    "theta",
+    "theta_se",
+    "reason"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "attempt_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "employee_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "test_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "passed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "test_version_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "theta": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "theta_se": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "expired",
+        "confidence",
+        "precision",
+        "limit",
+        "exhausted"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "theta": {
+        "type": "null"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "theta_se": {
+        "type": "null"
+      },
+      "passed": {
+        "type": "null"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "theta_se": {
+        "type": "number"
+      }
+    }
+  }
+}
