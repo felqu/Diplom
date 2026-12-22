@@ -1,5 +1,6 @@
-from api_gateway.main import app
 from fastapi.testclient import TestClient
+
+from api_gateway.main import app
 
 
 def test_health() -> None:

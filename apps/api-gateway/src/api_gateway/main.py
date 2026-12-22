@@ -6,7 +6,12 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.security import HTTPBasic
 from pydantic import PositiveInt
 
-app = FastAPI(title="Платформа тестирования персонала", version="0.2.0")
+from . import knowledge
+
+app = FastAPI(
+    title="Платформа тестирования персонала", version="0.2.0", lifespan=knowledge.lifespan
+)
+app.include_router(knowledge.router)
 credentials = Depends(HTTPBasic())
 
 

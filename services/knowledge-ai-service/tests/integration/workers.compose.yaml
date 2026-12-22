@@ -1,0 +1,23 @@
+services:
+  knowledge-db:
+    ports: ["127.0.0.1:52193:5432"]
+  message-broker:
+    ports: !override ["127.0.0.1:52194:5672"]
+  object-storage:
+    ports: !override ["127.0.0.1:52195:9000"]
+  api-gateway:
+    depends_on: !override
+      knowledge-ai-service:
+        condition: service_started
+    ports: !override ["127.0.0.1:52196:8000"]
+    environment:
+      IDENTITY_ORGANIZATION_SERVICE_URL: http://host.docker.internal:52197
+  knowledge-index-worker:
+    environment:
+      EMBEDDING_DIMENSION: 3
+      OLLAMA_BASE_URL: http://host.docker.internal:52197
+  knowledge-generation-worker:
+    environment:
+      EMBEDDING_DIMENSION: 3
+      OLLAMA_BASE_URL: http://host.docker.internal:52197
+      LOCAL_LLM_BASE_URL: http://host.docker.internal:52197

@@ -3,7 +3,17 @@ name = "api-gateway"
 version = "0.1.0"
 description = "External API gateway for the learning platform"
 requires-python = ">=3.12"
-dependencies = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "httpx>=0.27"]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27,<1",
+    "python-multipart>=0.0.20",
+    "diplom-knowledge-rpc==0.1.0",
+    "aio-pika>=9.5,<10",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

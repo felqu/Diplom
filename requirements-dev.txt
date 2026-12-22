@@ -1,3 +1,4 @@
+-e ./libs/knowledge-rpc
 -e ./libs/llm-client
 -e ./apps/api-gateway
 -e ./services/assessment-testing-service

@@ -13,15 +13,52 @@ x-postgres: &postgres
     timeout: 3s
     retries: 20
 
+x-knowledge: &knowledge
+  build:
+    context: ./services/knowledge-ai-service
+    additional_contexts:
+      llm_client: ./libs/llm-client
+      knowledge_rpc: ./libs/knowledge-rpc
+  depends_on: &knowledge-deps
+    knowledge-db:
+      condition: service_healthy
+    message-broker:
+      condition: service_healthy
+
+x-knowledge-env: &knowledge-env
+  DATABASE_URL: postgresql://knowledge:${KNOWLEDGE_PASSWORD:-knowledge_dev}@knowledge-db/knowledge_ai
+  AMQP_URL: amqp://knowledge:${RABBITMQ_PASSWORD:-knowledge_dev}@message-broker:5672/
+
+x-storage: &storage
+  MINIO_ENDPOINT: object-storage:9000
+  MINIO_ACCESS_KEY: minio
+  MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:-miniosecret}
+  MINIO_BUCKET: ${MINIO_BUCKET:-knowledge}
+
+x-embedding: &embedding
+  OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+  OLLAMA_API_KEY: ${OLLAMA_API_KEY:-}
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-bge-m3}
+  EMBEDDING_DIMENSION: ${EMBEDDING_DIMENSION:-1024}
+  LLM_TIMEOUT: ${KNOWLEDGE_LLM_TIMEOUT:-60}
+
 services:
   api-gateway:
-    build: ./apps/api-gateway
+    build:
+      context: ./apps/api-gateway
+      additional_contexts:
+        knowledge_rpc: ./libs/knowledge-rpc
     ports:
       - "127.0.0.1:8000:8000"
     environment:
+      AMQP_URL: amqp://knowledge:${RABBITMQ_PASSWORD:-knowledge_dev}@message-broker:5672/
+      MINIO_ORIGIN: http://object-storage:9000
+      IDENTITY_ORGANIZATION_SERVICE_URL: http://identity-organization-service:8000
       ASSESSMENT_TESTING_SERVICE_URL: http://assessment-testing-service:8000
     depends_on:
       - assessment-testing-service
+      - identity-organization-service
+      - knowledge-ai-service
 
   identity-db:
     <<: *postgres
@@ -83,45 +120,76 @@ services:
         condition: service_started
 
   knowledge-ai-service:
-    build:
-      context: ./services/knowledge-ai-service
-      additional_contexts:
-        llm_client: ./libs/llm-client
+    <<: *knowledge
+    depends_on:
+      <<: *knowledge-deps
+      object-storage:
+        condition: service_started
+    restart: on-failure
+    environment:
+      <<: [*knowledge-env, *storage]
+
+  knowledge-index-worker:
+    <<: *knowledge
+    depends_on:
+      <<: *knowledge-deps
+      object-storage:
+        condition: service_started
+    restart: on-failure
+    command: ["python", "-m", "knowledge_ai_service.workers.indexing.worker"]
+    environment:
+      <<: [*knowledge-env, *storage, *embedding]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  knowledge-generation-worker:
+    <<: *knowledge
+    restart: on-failure
+    command: ["python", "-m", "knowledge_ai_service.workers.generation.worker"]
     volumes:
       - ./services/knowledge-ai-service/config/llm.yaml:/app/config/llm.yaml:ro
     environment:
-      <<: *llm-defaults
-      DATABASE_URL: postgresql://knowledge:${KNOWLEDGE_PASSWORD:-knowledge_dev}@knowledge-db/knowledge_ai
-      LLM_TIMEOUT: ${KNOWLEDGE_LLM_TIMEOUT:-60}
+      <<: [*knowledge-env, *llm-defaults, *embedding]
       LOCAL_LLM_BASE_URL: ${LOCAL_LLM_BASE_URL:-http://host.docker.internal:11434}
       LOCAL_LLM_API_KEY: ${LOCAL_LLM_API_KEY:-}
-      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
-      OLLAMA_API_KEY: ${OLLAMA_API_KEY:-}
       ZAI_API_KEY: ${ZAI_API_KEY:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
     extra_hosts:
       - "host.docker.internal:host-gateway"
-    depends_on:
-      knowledge-db:
-        condition: service_healthy
 
   message-broker:
     image: rabbitmq:3-management-alpine
+    hostname: message-broker
+    environment:
+      RABBITMQ_DEFAULT_USER: knowledge
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-knowledge_dev}
+    volumes:
+      - broker-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
     ports:
       - "127.0.0.1:5672:5672"
       - "127.0.0.1:15672:15672"
 
   object-storage:
-    image: minio/minio:latest
-    command: server /data --console-address ":9001"
+    # Локальная сборка MinIO 2025.5.24 из архива Bitnami.
+    image: bitnamilegacy/minio@sha256:451fe6858cb770cc9d0e77ba811ce287420f781c7c1b806a386f6896471a349c
+    volumes:
+      - knowledge-files:/bitnami/minio/data
     environment:
       MINIO_ROOT_USER: minio
+      MINIO_CONSOLE_PORT_NUMBER: 9001
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-miniosecret}
     ports:
       - "127.0.0.1:9000:9000"
       - "127.0.0.1:9001:9001"
 
 volumes:
+  broker-data:
+  knowledge-files:
   identity-data:
   assessment-data:
   knowledge-data:
